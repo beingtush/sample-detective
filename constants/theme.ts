@@ -87,6 +87,17 @@ export const shadows = {
   },
 } as const;
 
+export const CHAIN_COLORS = {
+  originGradientStart: 'rgba(245, 166, 35, 0.6)',   // amber
+  originGradientEnd: 'rgba(245, 166, 35, 0.1)',
+  descendantGradientStart: 'rgba(16, 185, 129, 0.6)', // green
+  descendantGradientEnd: 'rgba(16, 185, 129, 0.1)',
+  focusedBorder: '#8b5cf6',                           // purple
+  focusedGlow: 'rgba(139, 92, 246, 0.3)',
+  ribbonWidth: 12,
+  ribbonLabelBg: 'rgba(255, 255, 255, 0.08)',
+};
+
 export const ELEMENT_COLORS: Record<string, string> = {
   'Drum Pattern': colors.elementDrum,
   'Drum Break': colors.elementDrum,

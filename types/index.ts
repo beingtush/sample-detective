@@ -91,3 +91,5 @@ export interface AuthState {
   user: User | null;
   isLoading: boolean;
 }
+
+export type { NormalizedGenre, CachedSampleRef, CachedSongData } from './cache';

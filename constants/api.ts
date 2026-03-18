@@ -20,3 +20,5 @@ export const AUDIO_PREVIEW_DURATION_MS = 30_000;
 export const SEARCH_HISTORY_MAX = 10;
 export const CRATE_FIRESTORE_PATH = 'crate';
 export const USERS_COLLECTION = 'users';
+export const SAMPLES_COLLECTION = 'samples';
+export const CACHE_MAX_AGE_DAYS = 30;
