@@ -1,0 +1,1198 @@
+{
+  "songs": {
+    "7GhIk7Il098yCjg4BQjzvb": {
+      "title": "Cola Bottle Baby",
+      "artist": "Edwin Birdsong",
+      "year": 1979,
+      "genre": "Funk",
+      "producers": ["Edwin Birdsong"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "4sPmO7WMQUAf45kwMOtONw", "element": "Melody", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "trivia": "Edwin Birdsong's 'Cola Bottle Baby' was largely overlooked on its 1979 release, but Daft Punk flipping its synth riff for 'Harder, Better, Faster, Stronger' introduced Birdsong to an entirely new generation. Birdsong reportedly received significant royalties after the sample was cleared, finally getting the recognition his catalog deserved.",
+      "bpm": 114,
+      "key": "F minor"
+    },
+    "4sPmO7WMQUAf45kwMOtONw": {
+      "title": "Harder, Better, Faster, Stronger",
+      "artist": "Daft Punk",
+      "year": 2001,
+      "genre": "Electronic",
+      "producers": ["Daft Punk", "Thomas Bangalter", "Guy-Manuel de Homem-Christo"],
+      "sampledFrom": [
+        { "spotifyId": "7GhIk7Il098yCjg4BQjzvb", "element": "Melody", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "sampledBy": [
+        { "spotifyId": "5Z01UMMf7V1o0MzF86s6WJ", "element": "Vocal/Hook", "timestamp": "1:38", "confidence": 99 }
+      ],
+      "trivia": "Daft Punk built the entire melodic foundation of this track around a single looped chord progression chopped from Edwin Birdsong. The vocal processing — running their voices through a vocoder — became one of the defining sounds of early-2000s electronic music. Kanye's interpolation in 2007 brought the track to a massive new audience.",
+      "bpm": 123,
+      "key": "F minor"
+    },
+    "5Z01UMMf7V1o0MzF86s6WJ": {
+      "title": "Stronger",
+      "artist": "Kanye West",
+      "year": 2007,
+      "genre": "Hip-Hop",
+      "producers": ["Kanye West", "Daft Punk"],
+      "sampledFrom": [
+        { "spotifyId": "4sPmO7WMQUAf45kwMOtONw", "element": "Vocal/Hook", "timestamp": "1:38", "confidence": 99 }
+      ],
+      "sampledBy": [],
+      "trivia": "Kanye sampled Daft Punk directly and required both Thomas Bangalter and Guy-Manuel de Homem-Christo to be credited as producers on the track. The music video, shot in Japan and heavily influenced by Akira, cost over $1 million to produce and helped define the visual aesthetic of the late-2000s rap era.",
+      "bpm": 104,
+      "key": "F minor"
+    },
+    "2Fxmhks0bxGSBdJ92vM42m": {
+      "title": "Footsteps in the Dark",
+      "artist": "The Isley Brothers",
+      "year": 1977,
+      "genre": "Soul",
+      "producers": ["Ronald Isley", "Rudolph Isley", "O'Kelly Isley"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "1BwGnHMpzHNwOeF7GK8RlG", "element": "Bass Line", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "trivia": "The Isley Brothers recorded this slow-burning, guitar-driven groove for their album 'Go for Your Guns.' The interlocking guitar and bass lines created a hypnotic pocket that hip-hop producers would raid for decades. Ice Cube's use of the sample helped introduce the Isleys to a gangsta rap audience who had never heard the original.",
+      "bpm": 74,
+      "key": "G minor"
+    },
+    "1BwGnHMpzHNwOeF7GK8RlG": {
+      "title": "It Was a Good Day",
+      "artist": "Ice Cube",
+      "year": 1993,
+      "genre": "Hip-Hop",
+      "producers": ["DJ Pooh"],
+      "sampledFrom": [
+        { "spotifyId": "2Fxmhks0bxGSBdJ92vM42m", "element": "Bass Line", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "sampledBy": [],
+      "trivia": "DJ Pooh looped just a few bars of the Isleys' bass and guitar intro to create one of the most laid-back, iconic beats in West Coast hip-hop history. Ice Cube's vivid, day-in-the-life storytelling over the smooth sample turned a deceptively simple record into a cultural touchstone. Fans have spent years trying to pinpoint the exact 'good day' Cube was rapping about.",
+      "bpm": 96,
+      "key": "G minor"
+    },
+    "5Q0Nhxo0l2bP3pNjpGJwV1": {
+      "title": "Between the Sheets",
+      "artist": "The Isley Brothers",
+      "year": 1983,
+      "genre": "R&B",
+      "producers": ["Ronald Isley", "Rudolph Isley", "O'Kelly Isley"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "0UaMYEvWZi0ZqiDOoHU3YI", "element": "Melody", "timestamp": "0:00", "confidence": 98 }
+      ],
+      "trivia": "This silky, mid-tempo R&B ballad became one of the most sampled Isley Brothers tracks of the 1990s. Biggie's producer Easy Mo Bee lifted the lush synthesizer melody wholesale, giving 'Big Poppa' its instantly recognizable dreamy quality. The Isley Brothers had to be cleared as co-writers on the final release.",
+      "bpm": 82,
+      "key": "B-flat major"
+    },
+    "0UaMYEvWZi0ZqiDOoHU3YI": {
+      "title": "Big Poppa",
+      "artist": "The Notorious B.I.G.",
+      "year": 1994,
+      "genre": "Hip-Hop",
+      "producers": ["Easy Mo Bee"],
+      "sampledFrom": [
+        { "spotifyId": "5Q0Nhxo0l2bP3pNjpGJwV1", "element": "Melody", "timestamp": "0:00", "confidence": 98 }
+      ],
+      "sampledBy": [],
+      "trivia": "Easy Mo Bee pitched down the Isley Brothers sample and let Biggie's languid, confident delivery float over the top. The track helped establish Biggie as not just a street rapper but a luxury lifestyle narrator, and the video — shot poolside in Los Angeles — is quintessential mid-90s hip-hop opulence.",
+      "bpm": 82,
+      "key": "B-flat major"
+    },
+    "4OBJLgvLkGCBLRZBL7wkYQ": {
+      "title": "Nautilus",
+      "artist": "Bob James",
+      "year": 1974,
+      "genre": "Jazz-Funk",
+      "producers": ["Bob James"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "1hR0fIFK2qRG3f3RF70pb7", "element": "Break", "timestamp": "1:22", "confidence": 99 },
+        { "spotifyId": "7hQJA50XrCWABAu5v6QZ4i", "element": "Break", "timestamp": "1:22", "confidence": 97 },
+        { "spotifyId": "3rWbLPgbMhRDPfQBfAhuyW", "element": "Drum Break", "timestamp": "1:22", "confidence": 95 },
+        { "spotifyId": "0rbLRCiTB4OLbxfj2cBqhF", "element": "Bass Line", "timestamp": "0:30", "confidence": 92 }
+      ],
+      "trivia": "Bob James composed 'Nautilus' as a mellow jazz-fusion instrumental for his 1974 album 'One.' The track's drum break — a steady, slightly swinging pattern with a distinctive rim shot — became one of the most sampled breaks in hip-hop history, showing up on hundreds of recordings from the late 1980s onward.",
+      "bpm": 97,
+      "key": "D minor"
+    },
+    "1hR0fIFK2qRG3f3RF70pb7": {
+      "title": "Paid in Full",
+      "artist": "Eric B. & Rakim",
+      "year": 1987,
+      "genre": "Hip-Hop",
+      "producers": ["Eric B."],
+      "sampledFrom": [
+        { "spotifyId": "4OBJLgvLkGCBLRZBL7wkYQ", "element": "Break", "timestamp": "1:22", "confidence": 99 },
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Break", "timestamp": "0:44", "confidence": 90 },
+        { "spotifyId": "5JDd6FSMhJcVkPHs5BMGAZ", "element": "Drum Break", "timestamp": "0:15", "confidence": 88 }
+      ],
+      "sampledBy": [
+        { "spotifyId": "6rPO02ozF3bM7NnOV4h6s2", "element": "Melody", "timestamp": "0:14", "confidence": 88 }
+      ],
+      "trivia": "Eric B. & Rakim's debut album essentially codified the template for sample-based hip-hop production. 'Paid in Full' layers the Bob James break under Rakim's complex, internally-rhyming verses, showcasing a lyrical sophistication that was genuinely unprecedented at the time. Many critics regard this record as one of the most important hip-hop releases ever made.",
+      "bpm": 97,
+      "key": "D minor"
+    },
+    "7hQJA50XrCWABAu5v6QZ4i": {
+      "title": "Put It On",
+      "artist": "Big L",
+      "year": 1993,
+      "genre": "Hip-Hop",
+      "producers": ["Showbiz"],
+      "sampledFrom": [
+        { "spotifyId": "4OBJLgvLkGCBLRZBL7wkYQ", "element": "Break", "timestamp": "1:22", "confidence": 97 }
+      ],
+      "sampledBy": [],
+      "trivia": "Big L's debut single over a Nautilus-derived loop announced the arrival of one of Harlem's sharpest lyricists. Showbiz's minimal production left plenty of space for Big L's dense wordplay, and the track remains a touchstone for fans of the golden-era New York underground scene.",
+      "bpm": 95,
+      "key": "D minor"
+    },
+    "3tJCkSJHMgFZln9gFEMhLD": {
+      "title": "Take Me to the Mardi Gras",
+      "artist": "Bob James",
+      "year": 1975,
+      "genre": "Jazz-Funk",
+      "producers": ["Bob James"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "3rWbLPgbMhRDPfQBfAhuyW", "element": "Horns", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "trivia": "Bob James's brass-heavy reimagining of Paul Simon's 'Take Me to the Mardi Gras' gave hip-hop producers an endlessly versatile horn loop. The staccato trumpet hits at the track's opening have been lifted and chopped into countless records, most famously forming the melodic spine of Pete Rock & CL Smooth's tearful tribute to Trouble T-Roy.",
+      "bpm": 100,
+      "key": "G major"
+    },
+    "3rWbLPgbMhRDPfQBfAhuyW": {
+      "title": "They Reminisce Over You (T.R.O.Y.)",
+      "artist": "Pete Rock & CL Smooth",
+      "year": 1992,
+      "genre": "Hip-Hop",
+      "producers": ["Pete Rock"],
+      "sampledFrom": [
+        { "spotifyId": "3tJCkSJHMgFZln9gFEMhLD", "element": "Horns", "timestamp": "0:00", "confidence": 99 },
+        { "spotifyId": "4OBJLgvLkGCBLRZBL7wkYQ", "element": "Drum Break", "timestamp": "1:22", "confidence": 95 }
+      ],
+      "sampledBy": [],
+      "trivia": "Pete Rock wrote this elegiac tribute to Heavy D's dancer Troy Dixon (Trouble T-Roy) who died in a 1990 fall. The combination of Bob James's mournful horn loop and a plucked soul sample creates one of the most emotionally resonant beats in rap history. Rolling Stone named it one of the 500 greatest songs of all time.",
+      "bpm": 96,
+      "key": "G major"
+    },
+    "2Dek5WEoFtWAOOR8nBQGbq": {
+      "title": "Funky Drummer",
+      "artist": "James Brown",
+      "year": 1970,
+      "genre": "Funk",
+      "producers": ["James Brown"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "6rPO02ozF3bM7NnOV4h6s2", "element": "Drum Break", "timestamp": "5:25", "confidence": 99 },
+        { "spotifyId": "1hR0fIFK2qRG3f3RF70pb7", "element": "Drum Break", "timestamp": "0:44", "confidence": 90 },
+        { "spotifyId": "5xoJhWTtbIBfqkxABkHMg5", "element": "Drum Break", "timestamp": "5:25", "confidence": 98 },
+        { "spotifyId": "7oYPAoFiX9FUMFTiCMIHoc", "element": "Drum Break", "timestamp": "5:25", "confidence": 96 },
+        { "spotifyId": "0rbLRCiTB4OLbxfj2cBqhF", "element": "Drum Pattern", "timestamp": "5:25", "confidence": 94 },
+        { "spotifyId": "4S0MKBGJpnhHEWnioqETm5", "element": "Drum Break", "timestamp": "5:25", "confidence": 95 },
+        { "spotifyId": "6Uq9az0CBuKSMuIhKOORBM", "element": "Drum Break", "timestamp": "5:25", "confidence": 88 }
+      ],
+      "trivia": "Clyde Stubblefield's four-bar drum solo at the 5:25 mark of 'Funky Drummer' is the most sampled drum break in the history of recorded music. The pattern — a syncopated, polyrhythmic combination of kick, snare, and hi-hat — laid the foundation for hip-hop's rhythmic vocabulary. James Brown reportedly paid Stubblefield only his standard session rate with no subsequent royalties.",
+      "bpm": 109,
+      "key": "C minor"
+    },
+    "6rPO02ozF3bM7NnOV4h6s2": {
+      "title": "Fight the Power",
+      "artist": "Public Enemy",
+      "year": 1989,
+      "genre": "Hip-Hop",
+      "producers": ["The Bomb Squad"],
+      "sampledFrom": [
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Break", "timestamp": "5:25", "confidence": 99 },
+        { "spotifyId": "1hR0fIFK2qRG3f3RF70pb7", "element": "Melody", "timestamp": "0:14", "confidence": 88 },
+        { "spotifyId": "3xWq2hTKThqWAGnmELe7L4", "element": "Horns", "timestamp": "0:18", "confidence": 85 },
+        { "spotifyId": "8JNkE3VxBoCqpNHiMkPX0A", "element": "Break", "timestamp": "0:16", "confidence": 86 },
+        { "spotifyId": "0qgGzBDwU6YJNKGBo2ipYt", "element": "Vocal/Hook", "timestamp": "0:06", "confidence": 92 },
+        { "spotifyId": "1GbKqJGOGNxaU7B6M4Jxfd", "element": "Horns", "timestamp": "0:22", "confidence": 80 }
+      ],
+      "sampledBy": [],
+      "trivia": "Originally commissioned for Spike Lee's Do the Right Thing, 'Fight the Power' is one of the most politically charged and sonically dense records ever made. The Bomb Squad layered over two dozen samples into a wall of noise, with the Funky Drummer break serving as the rhythmic glue. Rolling Stone ranks it as one of the greatest singles of all time.",
+      "bpm": 108,
+      "key": "C minor"
+    },
+    "3xWq2hTKThqWAGnmELe7L4": {
+      "title": "The Payback",
+      "artist": "James Brown",
+      "year": 1974,
+      "genre": "Funk",
+      "producers": ["James Brown", "Fred Wesley"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "6rPO02ozF3bM7NnOV4h6s2", "element": "Horns", "timestamp": "0:18", "confidence": 85 },
+        { "spotifyId": "5xoJhWTtbIBfqkxABkHMg5", "element": "Melody", "timestamp": "0:10", "confidence": 82 },
+        { "spotifyId": "6KuHuVuQoC8ib0uqLT6YOA", "element": "Drum Pattern", "timestamp": "0:04", "confidence": 80 }
+      ],
+      "trivia": "James Brown composed 'The Payback' as a message of retribution directed at a former business associate. The interlocking guitar, bass, and horn parts create an irresistible groove that hip-hop producers have looped and chopped on records across multiple decades. The track's sparse arrangement makes it particularly clean to sample.",
+      "bpm": 102,
+      "key": "E minor"
+    },
+    "5xoJhWTtbIBfqkxABkHMg5": {
+      "title": "Cold Sweat",
+      "artist": "James Brown",
+      "year": 1967,
+      "genre": "Funk",
+      "producers": ["James Brown"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "3xWq2hTKThqWAGnmELe7L4", "element": "Melody", "timestamp": "0:10", "confidence": 82 },
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Break", "timestamp": "5:25", "confidence": 98 },
+        { "spotifyId": "4S0MKBGJpnhHEWnioqETm5", "element": "Horns", "timestamp": "0:12", "confidence": 84 }
+      ],
+      "trivia": "'Cold Sweat' is widely regarded as the song that invented funk. James Brown stripped his music down to an almost purely rhythmic interplay between drums, bass, and guitar, essentially abandoning melodic structure in favor of groove. The track's influence on hip-hop production cannot be overstated.",
+      "bpm": 116,
+      "key": "C minor"
+    },
+    "0bwJDysgJCFluFE8j6KGaI": {
+      "title": "Move On Up",
+      "artist": "Curtis Mayfield",
+      "year": 1970,
+      "genre": "Soul",
+      "producers": ["Curtis Mayfield"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "6KuHuVuQoC8ib0uqLT6YOA", "element": "Horns", "timestamp": "0:00", "confidence": 99 },
+        { "spotifyId": "4S0MKBGJpnhHEWnioqETm5", "element": "Strings", "timestamp": "0:08", "confidence": 85 }
+      ],
+      "trivia": "Curtis Mayfield wrote this sweeping, seven-minute gospel-soul anthem as a message of uplift and perseverance for the Black community. The cascading horn fanfare at the track's opening is one of the most recognizable sounds in soul history. Kanye West interpolated the main theme for 'Touch the Sky,' paying homage to Mayfield's legacy.",
+      "bpm": 119,
+      "key": "E-flat major"
+    },
+    "6KuHuVuQoC8ib0uqLT6YOA": {
+      "title": "Touch the Sky",
+      "artist": "Kanye West",
+      "year": 2005,
+      "genre": "Hip-Hop",
+      "producers": ["Kanye West", "No I.D."],
+      "sampledFrom": [
+        { "spotifyId": "0bwJDysgJCFluFE8j6KGaI", "element": "Horns", "timestamp": "0:00", "confidence": 99 },
+        { "spotifyId": "3xWq2hTKThqWAGnmELe7L4", "element": "Drum Pattern", "timestamp": "0:04", "confidence": 80 }
+      ],
+      "sampledBy": [],
+      "trivia": "Kanye West built 'Touch the Sky' around Curtis Mayfield's triumphant horn arrangement, creating a celebratory track that served as a mission statement for his Graduation-era persona. Lupe Fiasco's guest verse is widely considered one of the best guest appearances in Kanye's catalog. The Evel Knievel-inspired music video was later the subject of a lawsuit by the stunt performer himself.",
+      "bpm": 118,
+      "key": "E-flat major"
+    },
+    "3y5SnZGCFiosMFJzBjXuYS": {
+      "title": "Freddie's Dead",
+      "artist": "Curtis Mayfield",
+      "year": 1972,
+      "genre": "Soul",
+      "producers": ["Curtis Mayfield"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "4S0MKBGJpnhHEWnioqETm5", "element": "Bass Line", "timestamp": "0:06", "confidence": 89 },
+        { "spotifyId": "7oYPAoFiX9FUMFTiCMIHoc", "element": "Melody", "timestamp": "0:20", "confidence": 83 }
+      ],
+      "trivia": "Recorded as part of the Superfly soundtrack, 'Freddie's Dead' was Curtis Mayfield's unflinching commentary on the destruction wrought by the drug trade in Black communities. The descending bass line and wah-wah guitar created a sound that captured the bleakness of the era, and the track's groove became a staple source material for hip-hop producers.",
+      "bpm": 103,
+      "key": "C minor"
+    },
+    "2takcwOaAZWiXQijPHIx7B": {
+      "title": "Pastime Paradise",
+      "artist": "Stevie Wonder",
+      "year": 1976,
+      "genre": "Soul",
+      "producers": ["Stevie Wonder"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "1301WleyT98MSxVHPZCA6M", "element": "Melody", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "trivia": "Stevie Wonder wrote this dark, choir-driven meditation on shallow living and materialism for his landmark 'Songs in the Key of Life' album. The track's haunting minor key choral arrangement and understated groove make it one of the most distinctive samples in pop music — Coolio transformed it into a searing portrait of gang life without losing any of its spiritual weight.",
+      "bpm": 82,
+      "key": "C minor"
+    },
+    "1301WleyT98MSxVHPZCA6M": {
+      "title": "Gangsta's Paradise",
+      "artist": "Coolio",
+      "year": 1995,
+      "genre": "Hip-Hop",
+      "producers": ["Doug Rasheed"],
+      "sampledFrom": [
+        { "spotifyId": "2takcwOaAZWiXQijPHIx7B", "element": "Melody", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "sampledBy": [],
+      "trivia": "Coolio originally wrote 'Gangsta's Paradise' for the Dangerous Minds soundtrack and was reportedly furious when Weird Al Yankovic parodied it as 'Amish Paradise' without asking permission. Stevie Wonder initially withheld clearance for the sample until he heard the full track. It became the best-selling single of 1995 in the United States.",
+      "bpm": 82,
+      "key": "C minor"
+    },
+    "5kHMkfBdEoS6mDYxIGPqHp": {
+      "title": "As Long as I've Got You",
+      "artist": "The Charmels",
+      "year": 1967,
+      "genre": "Soul",
+      "producers": ["Isaac Hayes", "David Porter"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "1TfqLAPs4K3s2rJMoCokcS", "element": "Strings", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "trivia": "Isaac Hayes and David Porter wrote and produced this lush, orchestral soul ballad for the Charmels at Stax Records. The strings-and-piano intro has an ethereal, almost cinematic quality that Wu-Tang Clan used as the foundation for their defining anthem about the struggle for financial survival in New York City.",
+      "bpm": 78,
+      "key": "E-flat minor"
+    },
+    "1TfqLAPs4K3s2rJMoCokcS": {
+      "title": "C.R.E.A.M.",
+      "artist": "Wu-Tang Clan",
+      "year": 1993,
+      "genre": "Hip-Hop",
+      "producers": ["RZA"],
+      "sampledFrom": [
+        { "spotifyId": "5kHMkfBdEoS6mDYxIGPqHp", "element": "Strings", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "sampledBy": [],
+      "trivia": "RZA pitched the Charmels sample down and looped it into a bleak, hypnotic backdrop for Raekwon and Inspectah Deck's vivid street narratives. The acronym C.R.E.A.M. — 'Cash Rules Everything Around Me' — entered the American lexicon and became one of the most quoted lines in hip-hop history. The song cemented Wu-Tang's status as the most important group to emerge from New York in the 1990s.",
+      "bpm": 80,
+      "key": "E-flat minor"
+    },
+    "2RlgNHKcydI9sayD2Df2xp": {
+      "title": "It's a New Day",
+      "artist": "Skull Snaps",
+      "year": 1973,
+      "genre": "Funk",
+      "producers": ["George Kerr"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "0rbLRCiTB4OLbxfj2cBqhF", "element": "Drum Break", "timestamp": "0:02", "confidence": 99 }
+      ],
+      "trivia": "The Skull Snaps drum break — a crisp, punchy pattern that opens within the first two seconds — is one of the most coveted breakbeats in hip-hop crate digging culture. Producers prize it for its clean, isolated sound that loops without clicking. Nas's 'The World Is Yours' elevated the obscure track to legend status.",
+      "bpm": 102,
+      "key": "G minor"
+    },
+    "0rbLRCiTB4OLbxfj2cBqhF": {
+      "title": "The World Is Yours",
+      "artist": "Nas",
+      "year": 1994,
+      "genre": "Hip-Hop",
+      "producers": ["Pete Rock"],
+      "sampledFrom": [
+        { "spotifyId": "2RlgNHKcydI9sayD2Df2xp", "element": "Drum Break", "timestamp": "0:02", "confidence": 99 },
+        { "spotifyId": "4OBJLgvLkGCBLRZBL7wkYQ", "element": "Bass Line", "timestamp": "0:30", "confidence": 92 },
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Pattern", "timestamp": "5:25", "confidence": 94 }
+      ],
+      "sampledBy": [],
+      "trivia": "Pete Rock produced this introspective masterpiece for Nas's debut album Illmatic, widely regarded as the greatest hip-hop album ever made. The futuristic, layered beat complements Nas's philosophical verses about ambition and mortality. The title was inspired by the famous Scarface quote and the helium balloon in the music video became an iconic image.",
+      "bpm": 95,
+      "key": "G minor"
+    },
+    "4QlSMQTHHFGGgPRBbN1UJM": {
+      "title": "I Got a Woman",
+      "artist": "Ray Charles",
+      "year": 1954,
+      "genre": "R&B",
+      "producers": ["Ray Charles"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "3S0tFzvRMgRQfMGHiJ6lGU", "element": "Vocal/Hook", "timestamp": "0:04", "confidence": 99 }
+      ],
+      "trivia": "Ray Charles recorded 'I Got a Woman' by adapting the gospel song 'It Must Be Jesus' into a secular love song, scandalizing religious audiences who felt he was profaning sacred music. The track was one of the first recordings to fully merge gospel feel with R&B instrumentation. Kanye's direct vocal interpolation in 'Gold Digger' introduced Charles's singing to a new generation.",
+      "bpm": 134,
+      "key": "A major"
+    },
+    "3S0tFzvRMgRQfMGHiJ6lGU": {
+      "title": "Gold Digger",
+      "artist": "Kanye West",
+      "year": 2005,
+      "genre": "Hip-Hop",
+      "producers": ["Kanye West"],
+      "sampledFrom": [
+        { "spotifyId": "4QlSMQTHHFGGgPRBbN1UJM", "element": "Vocal/Hook", "timestamp": "0:04", "confidence": 99 }
+      ],
+      "sampledBy": [],
+      "trivia": "Kanye West originally wanted Ray Charles to perform the hook himself, but Charles passed away in June 2004 before the track was completed. Jamie Foxx, who had just played Charles in the Oscar-winning biopic, was brought in to re-record the vocal instead. 'Gold Digger' spent ten consecutive weeks at number one on the Billboard Hot 100.",
+      "bpm": 112,
+      "key": "A major"
+    },
+    "5RqSsdzTNPX9BPflWxBbT8": {
+      "title": "I Keep Forgettin' (Every Time You're Near)",
+      "artist": "Michael McDonald",
+      "year": 1982,
+      "genre": "R&B",
+      "producers": ["Ted Templeman"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "7oYPAoFiX9FUMFTiCMIHoc", "element": "Melody", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "trivia": "Michael McDonald's blue-eyed soul ballad became one of the most recognizable samples in West Coast hip-hop history thanks to Warren G. The opening synth-bass melody is reproduced almost note-for-note in 'Regulate,' creating an eerie feeling of familiarity for listeners who knew the original. McDonald himself cleared the sample and reportedly loved what Warren G did with it.",
+      "bpm": 100,
+      "key": "A minor"
+    },
+    "7oYPAoFiX9FUMFTiCMIHoc": {
+      "title": "Regulate",
+      "artist": "Warren G & Nate Dogg",
+      "year": 1994,
+      "genre": "Hip-Hop",
+      "producers": ["Warren G"],
+      "sampledFrom": [
+        { "spotifyId": "5RqSsdzTNPX9BPflWxBbT8", "element": "Melody", "timestamp": "0:00", "confidence": 99 },
+        { "spotifyId": "3y5SnZGCFiosMFJzBjXuYS", "element": "Melody", "timestamp": "0:20", "confidence": 83 },
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Break", "timestamp": "5:25", "confidence": 96 },
+        { "spotifyId": "3y5SnZGCFiosMFJzBjXuYS", "element": "Melody", "timestamp": "0:20", "confidence": 83 }
+      ],
+      "sampledBy": [],
+      "trivia": "Warren G and Nate Dogg's storytelling duet over the Michael McDonald sample became the defining soundtrack of mid-1990s Long Beach. The contrast between Warren's narration and Nate Dogg's silky singing was immediately influential on West Coast production styles. Nate Dogg's delivery on this track established the hook-singer template that shaped R&B-inflected hip-hop for the next decade.",
+      "bpm": 100,
+      "key": "A minor"
+    },
+    "6Umi95XYCDMRwC0M6aSuWb": {
+      "title": "Thank You",
+      "artist": "Dido",
+      "year": 1999,
+      "genre": "Pop",
+      "producers": ["Dido Armstrong", "Pascal Gabriel"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "3DXncPQOG4VBw3QHh3S817", "element": "Vocal/Hook", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "trivia": "Dido wrote 'Thank You' about her then-boyfriend and recorded it for her debut album 'No Angel.' When Eminem sampled the opening hook for 'Stan,' the exposure transformed Dido from a cult artist into a global star almost overnight. She appeared in the music video for 'Stan,' playing the girlfriend addressed in the fictional fan's letters.",
+      "bpm": 87,
+      "key": "E major"
+    },
+    "3DXncPQOG4VBw3QHh3S817": {
+      "title": "Stan",
+      "artist": "Eminem",
+      "year": 2000,
+      "genre": "Hip-Hop",
+      "producers": ["Eminem", "Mark Bass"],
+      "sampledFrom": [
+        { "spotifyId": "6Umi95XYCDMRwC0M6aSuWb", "element": "Vocal/Hook", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "sampledBy": [],
+      "trivia": "Eminem's epistolary concept track about an obsessive fan introduced the word 'stan' into the English language as a verb meaning extreme fan devotion. The track's storytelling structure — told entirely through letters — was unprecedented in mainstream rap. The word 'stan' was officially added to the Merriam-Webster dictionary in 2017.",
+      "bpm": 75,
+      "key": "E major"
+    },
+    "4xkM0BG0eCWMPHMRkFNZOr": {
+      "title": "When the Levee Breaks",
+      "artist": "Led Zeppelin",
+      "year": 1971,
+      "genre": "Rock",
+      "producers": ["Jimmy Page"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "4S0MKBGJpnhHEWnioqETm5", "element": "Drum Break", "timestamp": "0:00", "confidence": 97 },
+        { "spotifyId": "6FtGAJFBHZxlXCYRMNoQHD", "element": "Drum Pattern", "timestamp": "0:00", "confidence": 92 }
+      ],
+      "trivia": "John Bonham recorded his earth-shaking drum performance for 'When the Levee Breaks' in the stairwell of Headley Grange, with the microphones placed at the top of the stairs to capture the natural reverb of the space. The resulting sound — massive, cavernous, and unmistakable — has been sampled by everyone from the Beastie Boys to Alanis Morissette.",
+      "bpm": 76,
+      "key": "F minor"
+    },
+    "4S0MKBGJpnhHEWnioqETm5": {
+      "title": "Rhymin & Stealin",
+      "artist": "Beastie Boys",
+      "year": 1986,
+      "genre": "Hip-Hop",
+      "producers": ["Rick Rubin", "Beastie Boys"],
+      "sampledFrom": [
+        { "spotifyId": "4xkM0BG0eCWMPHMRkFNZOr", "element": "Drum Break", "timestamp": "0:00", "confidence": 97 },
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Break", "timestamp": "5:25", "confidence": 95 },
+        { "spotifyId": "5xoJhWTtbIBfqkxABkHMg5", "element": "Horns", "timestamp": "0:12", "confidence": 84 },
+        { "spotifyId": "0bwJDysgJCFluFE8j6KGaI", "element": "Strings", "timestamp": "0:08", "confidence": 85 },
+        { "spotifyId": "3y5SnZGCFiosMFJzBjXuYS", "element": "Bass Line", "timestamp": "0:06", "confidence": 89 }
+      ],
+      "sampledBy": [],
+      "trivia": "Opening track from Licensed to Ill, the best-selling rap album of the 1980s, 'Rhymin & Stealin' combined Led Zeppelin's thunderous drum sound with irreverent pirate imagery to announce a new era of rock-rap fusion. Rick Rubin's production approach of layering rock samples over hip-hop beats was genuinely revolutionary for 1986.",
+      "bpm": 100,
+      "key": "F minor"
+    },
+    "6FtGAJFBHZxlXCYRMNoQHD": {
+      "title": "You Oughta Know",
+      "artist": "Alanis Morissette",
+      "year": 1995,
+      "genre": "Rock",
+      "producers": ["Glen Ballard"],
+      "sampledFrom": [
+        { "spotifyId": "4xkM0BG0eCWMPHMRkFNZOr", "element": "Drum Pattern", "timestamp": "0:00", "confidence": 92 }
+      ],
+      "sampledBy": [],
+      "trivia": "Glen Ballard programmed the drums for 'You Oughta Know' based heavily on the feel and sound of John Bonham's legendary Levee Breaks performance, giving Morissette's angry breakup anthem a raw, physical intensity. The Flea bass line and Dave Navarro guitar solo add to the track's visceral power. The song launched Jagged Little Pill into a cultural phenomenon.",
+      "bpm": 148,
+      "key": "F minor"
+    },
+    "1WGbBDpBCBgOaTkpFqUGSg": {
+      "title": "Juicy Fruit",
+      "artist": "Mtume",
+      "year": 1983,
+      "genre": "R&B",
+      "producers": ["James Mtume", "Reggie Lucas"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "3oKIPTwMz20vBMGQdRx8NF", "element": "Melody", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "trivia": "Mtume's synth-heavy R&B track was a moderate commercial success in 1983 but its importance to hip-hop culture was cemented when Biggie sampled it a decade later. The track's candy-sweet synthesizer melody and warm bassline proved perfect for Biggie's nostalgic debut single, turning a forgotten electro-funk record into a hip-hop cornerstone.",
+      "bpm": 94,
+      "key": "F major"
+    },
+    "3oKIPTwMz20vBMGQdRx8NF": {
+      "title": "Juicy",
+      "artist": "The Notorious B.I.G.",
+      "year": 1994,
+      "genre": "Hip-Hop",
+      "producers": ["Sean 'Puffy' Combs", "Pete Rock"],
+      "sampledFrom": [
+        { "spotifyId": "1WGbBDpBCBgOaTkpFqUGSg", "element": "Melody", "timestamp": "0:00", "confidence": 99 },
+        { "spotifyId": "0qgGzBDwU6YJNKGBo2ipYt", "element": "Vocal/Hook", "timestamp": "1:20", "confidence": 89 },
+        { "spotifyId": "5JDd6FSMhJcVkPHs5BMGAZ", "element": "Drum Break", "timestamp": "0:02", "confidence": 94 }
+      ],
+      "sampledBy": [],
+      "trivia": "Biggie's debut single is one of the greatest rags-to-riches narrative tracks in rap history. He dedicated the song to all the teachers and nobody who believed in him, flipping the standard success story template into a pointed rebuke of his doubters. The Mtume loop gives the track an immediate warmth and nostalgia that perfectly frames Biggie's reminiscences.",
+      "bpm": 94,
+      "key": "F major"
+    },
+    "4pDBm9XMFAGqgLWcqbwSzO": {
+      "title": "I Want You Back",
+      "artist": "The Jackson 5",
+      "year": 1969,
+      "genre": "Pop",
+      "producers": ["The Corporation"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "6dOtVTDdiauQNBQEDOtlAB", "element": "Melody", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "trivia": "The Jackson 5's debut single introduced an eleven-year-old Michael Jackson to the world with an irresistibly buoyant pop-soul performance that went straight to number one. The track's opening piano riff is one of the most recognizable passages in pop music. Jay-Z's interpolation in 'IZZO' updated the track's celebratory energy for a new millennium.",
+      "bpm": 128,
+      "key": "A-flat major"
+    },
+    "6dOtVTDdiauQNBQEDOtlAB": {
+      "title": "IZZO (H.O.V.A.)",
+      "artist": "Jay-Z",
+      "year": 2001,
+      "genre": "Hip-Hop",
+      "producers": ["Kanye West"],
+      "sampledFrom": [
+        { "spotifyId": "4pDBm9XMFAGqgLWcqbwSzO", "element": "Melody", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "sampledBy": [],
+      "trivia": "Kanye West produced 'IZZO (H.O.V.A.)' by flipping the Jackson 5 sample into a triumphant beat that announced Jay-Z's comeback after his 2000 retirement declaration. The track became the lead single from The Blueprint, widely considered Jay-Z's masterpiece, and introduced Kanye as one of the hottest producers in the game.",
+      "bpm": 120,
+      "key": "A-flat major"
+    },
+    "5h0VcFn83dCi6wAEVVbEy2": {
+      "title": "Atomic Dog",
+      "artist": "George Clinton",
+      "year": 1982,
+      "genre": "Funk",
+      "producers": ["George Clinton"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "2NdFKBCgkKpNO0V2YLAHwb", "element": "Melody", "timestamp": "0:00", "confidence": 99 },
+        { "spotifyId": "6KuHuVuQoC8ib0uqLT6YOA", "element": "Drum Pattern", "timestamp": "0:04", "confidence": 80 }
+      ],
+      "trivia": "George Clinton essentially built 'Atomic Dog' as a layer-by-layer construction of synthesizers, drum machines, and vocal grooves, recording different elements separately and combining them. The distinctive electronic bark sound and the 'bow wow wow yippee yo yippee yay' refrain made it instantly iconic. Snoop Dogg's debut single was built entirely around the track's DNA.",
+      "bpm": 104,
+      "key": "D minor"
+    },
+    "2NdFKBCgkKpNO0V2YLAHwb": {
+      "title": "Who Am I (What's My Name)?",
+      "artist": "Snoop Dogg",
+      "year": 1993,
+      "genre": "Hip-Hop",
+      "producers": ["Dr. Dre"],
+      "sampledFrom": [
+        { "spotifyId": "5h0VcFn83dCi6wAEVVbEy2", "element": "Melody", "timestamp": "0:00", "confidence": 99 },
+        { "spotifyId": "3w3y8KPHBLXdHBRFpYBZQR", "element": "Melody", "timestamp": "0:18", "confidence": 85 }
+      ],
+      "sampledBy": [],
+      "trivia": "Snoop Dogg's debut single was released while he was out on bail facing murder charges, making the nonchalant, funky delivery all the more remarkable. Dr. Dre constructed the beat almost entirely from George Clinton's 'Atomic Dog,' creating a g-funk sound — slow funk tempos, whining synths, and deep bass — that defined West Coast hip-hop for the early 1990s.",
+      "bpm": 94,
+      "key": "D minor"
+    },
+    "5FBeaWBfWbOGaQ4aBXE7sD": {
+      "title": "Everybody Loves the Sunshine",
+      "artist": "Roy Ayers",
+      "year": 1976,
+      "genre": "Jazz-Funk",
+      "producers": ["Roy Ayers"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "1dTNKNDCx53WyFqvIQgjMX", "element": "Melody", "timestamp": "0:00", "confidence": 97 },
+        { "spotifyId": "4ACGHy1YGI8tqKk6lGXQF3", "element": "Melody", "timestamp": "0:10", "confidence": 93 },
+        { "spotifyId": "1dTNKNDCx53WyFqKk6lGXQ", "element": "Melody", "timestamp": "0:00", "confidence": 97 },
+        { "spotifyId": "3q8mB8BkOTMPWXYsGaHFa7", "element": "Melody", "timestamp": "0:00", "confidence": 87 },
+        { "spotifyId": "5k4vCi1VZBbWCfJHUkDlN9", "element": "Melody", "timestamp": "0:04", "confidence": 86 }
+      ],
+      "trivia": "Roy Ayers's mellow, vibraphone-laden groove became one of the most sampled jazz-funk records of the hip-hop era. The track's hypnotic four-bar loop has appeared in records spanning from smooth hip-hop to UK garage. Ayers was one of the first jazz artists to embrace hip-hop's use of his catalog and collaborated with numerous rap artists throughout the 1990s.",
+      "bpm": 80,
+      "key": "E-flat major"
+    },
+    "1dTNKNDCx53WyFqKk6lGXQ": {
+      "title": "Keep Their Heads Ringin'",
+      "artist": "Dr. Dre",
+      "year": 1995,
+      "genre": "Hip-Hop",
+      "producers": ["Dr. Dre"],
+      "sampledFrom": [
+        { "spotifyId": "5FBeaWBfWbOGaQ4aBXE7sD", "element": "Melody", "timestamp": "0:00", "confidence": 97 }
+      ],
+      "sampledBy": [],
+      "trivia": "Dr. Dre recorded 'Keep Their Heads Ringin'' for the Friday soundtrack, and the funky Roy Ayers-based beat became one of the most beloved deep cuts in his catalog. The track showcases Dre's talent for transforming a mellow jazz-funk melody into a hard-hitting hip-hop production without stripping it of its original warmth.",
+      "bpm": 96,
+      "key": "E-flat major"
+    },
+    "4ACGHy1YGI8tqKk6lGXQF3": {
+      "title": "Can I Kick It?",
+      "artist": "A Tribe Called Quest",
+      "year": 1990,
+      "genre": "Hip-Hop",
+      "producers": ["Q-Tip", "Ali Shaheed Muhammad"],
+      "sampledFrom": [
+        { "spotifyId": "5FBeaWBfWbOGaQ4aBXE7sD", "element": "Melody", "timestamp": "0:10", "confidence": 93 },
+        { "spotifyId": "3nqYi7fFMGEDFQ9KA3EMBB", "element": "Bass Line", "timestamp": "0:00", "confidence": 98 },
+        { "spotifyId": "0vFDMJr6GlCh9sFVGInwPW", "element": "Drum Break", "timestamp": "0:14", "confidence": 88 }
+      ],
+      "sampledBy": [],
+      "trivia": "Q-Tip built 'Can I Kick It?' around Lou Reed's bass line from 'Walk on the Wild Side,' a choice that showed ATCQ's eclectic, genre-defying approach to sampling. Lou Reed's publishing company initially denied clearance, and the track was almost pulled from the album. Eventually cleared, it became one of the defining songs of the Native Tongues movement.",
+      "bpm": 97,
+      "key": "A major"
+    },
+    "3nqYi7fFMGEDFQ9KA3EMBB": {
+      "title": "Walk on the Wild Side",
+      "artist": "Lou Reed",
+      "year": 1972,
+      "genre": "Rock",
+      "producers": ["David Bowie", "Mick Ronson"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "4ACGHy1YGI8tqKk6lGXQF3", "element": "Bass Line", "timestamp": "0:00", "confidence": 98 }
+      ],
+      "trivia": "Lou Reed wrote this character study about the denizens of Andy Warhol's Factory, including transgender women, hustlers, and drag queens — notably one of the first mainstream pop songs to reference such subjects without condemnation. The double bass line played by Herbie Flowers, who overdubbed both an acoustic and electric bass simultaneously, became one of the most recognizable passages in rock history.",
+      "bpm": 74,
+      "key": "C major"
+    },
+    "6nNd8k8OFYzCRXcUYRjmBK": {
+      "title": "Apache (Jump on It)",
+      "artist": "The Incredible Bongo Band",
+      "year": 1973,
+      "genre": "Funk",
+      "producers": ["Michael Viner"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "7cEQCbSJCFXmfwlxogjXbr", "element": "Break", "timestamp": "1:38", "confidence": 99 },
+        { "spotifyId": "5gx0C0sLGFVn3jKvBxHvx2", "element": "Drum Break", "timestamp": "1:38", "confidence": 98 },
+        { "spotifyId": "6H0GoNOMJ5h5oy9OzWxcSY", "element": "Break", "timestamp": "1:38", "confidence": 96 }
+      ],
+      "trivia": "The Incredible Bongo Band's 'Apache' contains what is widely considered the single most influential drum break in hip-hop history. The break section — featuring bongos, congas, and a thundering kick — has appeared in thousands of hip-hop recordings and is the foundation for entire genres of break-dancing music. Its ubiquity in early hip-hop is a testament to the art of DJ crate digging.",
+      "bpm": 113,
+      "key": "D minor"
+    },
+    "7cEQCbSJCFXmfwlxogjXbr": {
+      "title": "Apache (Jump On It)",
+      "artist": "Sugarhill Gang",
+      "year": 1981,
+      "genre": "Hip-Hop",
+      "producers": ["Sylvia Robinson"],
+      "sampledFrom": [
+        { "spotifyId": "6nNd8k8OFYzCRXcUYRjmBK", "element": "Break", "timestamp": "1:38", "confidence": 99 }
+      ],
+      "sampledBy": [],
+      "trivia": "The Sugarhill Gang repurposed the Apache break into one of the first hip-hop dance records, making the break's rhythmic potential accessible to mainstream audiences. This recording helped establish the Apache break as the definitive party-starting beat, from block parties in the Bronx to nightclubs worldwide.",
+      "bpm": 100,
+      "key": "D minor"
+    },
+    "5gx0C0sLGFVn3jKvBxHvx2": {
+      "title": "Let Me Clear My Throat",
+      "artist": "DJ Kool",
+      "year": 1996,
+      "genre": "Hip-Hop",
+      "producers": ["DJ Kool"],
+      "sampledFrom": [
+        { "spotifyId": "6nNd8k8OFYzCRXcUYRjmBK", "element": "Drum Break", "timestamp": "1:38", "confidence": 98 }
+      ],
+      "sampledBy": [],
+      "trivia": "DJ Kool's 'Let Me Clear My Throat' became one of the most enduring hip-hop crowd-rousing tracks of the 1990s, built directly on the Apache break's irresistible energy. The track is a staple of sporting events, parties, and DJ sets to this day, demonstrating the Apache break's seemingly inexhaustible appeal.",
+      "bpm": 106,
+      "key": "D minor"
+    },
+    "6H0GoNOMJ5h5oy9OzWxcSY": {
+      "title": "O.P.P.",
+      "artist": "Naughty by Nature",
+      "year": 1991,
+      "genre": "Hip-Hop",
+      "producers": ["Kay Gee"],
+      "sampledFrom": [
+        { "spotifyId": "6nNd8k8OFYzCRXcUYRjmBK", "element": "Break", "timestamp": "1:38", "confidence": 96 },
+        { "spotifyId": "4pDBm9XMFAGqgLWcqbwSzO", "element": "Melody", "timestamp": "0:04", "confidence": 90 }
+      ],
+      "sampledBy": [],
+      "trivia": "Kay Gee's production combined the Jackson 5's 'ABC' bass line with the Apache break to create an utterly infectious groove. The track's acronym — standing for 'Other People's Property' — became a widespread pop culture phrase. 'O.P.P.' helped establish Naughty by Nature as one of the early 1990s' most commercially successful rap groups.",
+      "bpm": 100,
+      "key": "G major"
+    },
+    "3w3y8KPHBLXdHBRFpYBZQR": {
+      "title": "More Bounce to the Ounce",
+      "artist": "Zapp & Roger",
+      "year": 1980,
+      "genre": "Funk",
+      "producers": ["Roger Troutman", "Larry Troutman"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "0pEfp6cJPg7JYqCfFLlVnS", "element": "Bass Line", "timestamp": "0:00", "confidence": 97 },
+        { "spotifyId": "2NdFKBCgkKpNO0V2YLAHwb", "element": "Melody", "timestamp": "0:18", "confidence": 85 }
+      ],
+      "trivia": "Roger Troutman's pioneering use of a talk box on this extended funk workout helped define the West Coast funk sound that would be embraced by hip-hop producers a decade later. The track's minimal, locked-in groove — just bass, synth, and drums — made it perfect for looping. Roger's talk box technique directly influenced Dr. Dre's g-funk aesthetic.",
+      "bpm": 110,
+      "key": "C minor"
+    },
+    "0pEfp6cJPg7JYqCfFLlVnS": {
+      "title": "Nuthin' But a G Thang",
+      "artist": "Dr. Dre",
+      "year": 1992,
+      "genre": "Hip-Hop",
+      "producers": ["Dr. Dre"],
+      "sampledFrom": [
+        { "spotifyId": "3w3y8KPHBLXdHBRFpYBZQR", "element": "Bass Line", "timestamp": "0:00", "confidence": 97 },
+        { "spotifyId": "2GbFAoqIhB5WkMK5hFOsMN", "element": "Melody", "timestamp": "0:06", "confidence": 99 }
+      ],
+      "sampledBy": [],
+      "trivia": "Dr. Dre built 'Nuthin' But a G Thang' around Leon Haywood's 1975 funk track, slowing the tempo and adding crisp drum machine patterns to create the ur-g-funk record. The track's first appearance with Snoop Dogg as a featured artist launched one of hip-hop's most iconic partnerships. The Zapp & Roger influence is felt in the synth textures throughout.",
+      "bpm": 94,
+      "key": "C minor"
+    },
+    "2GbFAoqIhB5WkMK5hFOsMN": {
+      "title": "I Wanna Do Something Freaky to You",
+      "artist": "Leon Haywood",
+      "year": 1975,
+      "genre": "Funk",
+      "producers": ["Leon Haywood"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "0pEfp6cJPg7JYqCfFLlVnS", "element": "Melody", "timestamp": "0:06", "confidence": 99 }
+      ],
+      "trivia": "Leon Haywood's mellow funk track was a regional hit in 1975 but gained its greatest notoriety when Dr. Dre sampled the opening melody for 'Nuthin' But a G Thang.' The track's relaxed, laid-back groove — built around a simple but perfectly executed bass and keyboard figure — embodied exactly the feeling Dre was trying to capture in g-funk. Haywood received substantial royalties from the usage.",
+      "bpm": 92,
+      "key": "C minor"
+    },
+    "1xh5NwpOuRoYvYBvt2E3iT": {
+      "title": "Sing a Simple Song",
+      "artist": "Sly & the Family Stone",
+      "year": 1968,
+      "genre": "Funk",
+      "producers": ["Sly Stone"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "5gx0C0sLGFVn3jKvBxHvx2", "element": "Drum Pattern", "timestamp": "0:02", "confidence": 88 },
+        { "spotifyId": "6rPO02ozF3bM7NnOV4h6H2", "element": "Break", "timestamp": "0:08", "confidence": 82 },
+        { "spotifyId": "6H0GoNOMJ5h5oy9OzWxcSY", "element": "Drum Break", "timestamp": "0:10", "confidence": 79 }
+      ],
+      "trivia": "The B-side to 'Everyday People,' 'Sing a Simple Song' features one of the tightest, most driving grooves in Sly Stone's catalog. The track's drum and bass interplay has made it a favourite among hip-hop producers hunting for breaks. Sly & the Family Stone's racially and gender-integrated band was itself a radical political statement in 1968.",
+      "bpm": 112,
+      "key": "G minor"
+    },
+    "5tBfdGPL9KcCi6yTsK9P5D": {
+      "title": "Summer in the City",
+      "artist": "Quincy Jones",
+      "year": 1973,
+      "genre": "Jazz-Funk",
+      "producers": ["Quincy Jones"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "6Uq9az0CBuKSMuIhKOORBM", "element": "Strings", "timestamp": "0:05", "confidence": 91 },
+        { "spotifyId": "0rbLRCiTB4OLbxfj2cBqhF", "element": "Melody", "timestamp": "1:10", "confidence": 86 }
+      ],
+      "trivia": "Quincy Jones recorded this funky, orchestral track as part of his 'You've Got It Bad Girl' album. The strings-over-funk arrangement became a template that producers would chase for years, and the track's combination of cinematic sweep and raw rhythm made it particularly amenable to sampling in hip-hop contexts.",
+      "bpm": 95,
+      "key": "A minor"
+    },
+    "6Uq9az0CBuKSMuIhKOORBM": {
+      "title": "93 'til Infinity",
+      "artist": "Souls of Mischief",
+      "year": 1993,
+      "genre": "Hip-Hop",
+      "producers": ["A-Plus"],
+      "sampledFrom": [
+        { "spotifyId": "5tBfdGPL9KcCi6yTsK9P5D", "element": "Strings", "timestamp": "0:05", "confidence": 91 },
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Break", "timestamp": "5:25", "confidence": 88 },
+        { "spotifyId": "4IhJpXxNZFkB3JGCR19mEN", "element": "Melody", "timestamp": "0:22", "confidence": 94 },
+        { "spotifyId": "0vFDMJr6GlCh9sFVGInwPW", "element": "Drum Break", "timestamp": "0:14", "confidence": 82 }
+      ],
+      "sampledBy": [],
+      "trivia": "Souls of Mischief's debut single is one of the most perfectly balanced hip-hop records of the 1990s, with A-Plus's layered, jazzy production giving all four MCs room to display their technical skills. The Ahmad Jamal 'Swahililand' piano sample and Quincy Jones strings create a feeling of warm, summery nostalgia that perfectly complements the youthful energy of the lyrics.",
+      "bpm": 90,
+      "key": "A minor"
+    },
+    "4IhJpXxNZFkB3JGCR19mEN": {
+      "title": "Swahililand",
+      "artist": "Ahmad Jamal",
+      "year": 1974,
+      "genre": "Jazz",
+      "producers": ["Ahmad Jamal"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "6Uq9az0CBuKSMuIhKOORBM", "element": "Melody", "timestamp": "0:22", "confidence": 94 }
+      ],
+      "trivia": "Ahmad Jamal's virtuosic piano trio recording from his 'Freeflight' album features an expansive, freely improvised piece that showcases his unique rhythmic approach to jazz piano. The delicate, percussive piano figures that open the track were looped by A-Plus into the unforgettable melodic hook of '93 'til Infinity.'",
+      "bpm": 84,
+      "key": "A minor"
+    },
+    "3y5SnZGCFiosMFJzBj1uYS": {
+      "title": "I Do Love You",
+      "artist": "Billy Stewart",
+      "year": 1965,
+      "genre": "Soul",
+      "producers": ["Billy Davis"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "6Uq9az0CBuKSMuIhKOORBM", "element": "Vocal/Hook", "timestamp": "0:30", "confidence": 88 }
+      ],
+      "trivia": "Billy Stewart's soulful ballad is remembered for his distinctive stuttering vocal style, which gives the track an almost breathless urgency. The soaring chorus — particularly the title phrase — has been lifted and chopped by hip-hop producers looking for a soulful, emotionally resonant vocal sample.",
+      "bpm": 120,
+      "key": "E-flat major"
+    },
+    "1L0kY3ZWDEXkq43L8UyBTg": {
+      "title": "99 Problems",
+      "artist": "Jay-Z",
+      "year": 2004,
+      "genre": "Hip-Hop",
+      "producers": ["Rick Rubin"],
+      "sampledFrom": [
+        { "spotifyId": "2L9dSE3LQDf7XrMIXR3BVW", "element": "Break", "timestamp": "0:00", "confidence": 99 },
+        { "spotifyId": "3xWq2hTKThqWAGnmELe7L4", "element": "Horns", "timestamp": "0:12", "confidence": 82 }
+      ],
+      "sampledBy": [],
+      "trivia": "Rick Rubin produced this minimalist, guitar-driven track by building around Billy Squier's pummeling 'Big Beat' drum pattern. The result was one of Jay-Z's most critically acclaimed singles — a legal-system narrative delivered with ferocious, compressed energy. The music video, directed by Mark Romanek and shot in black and white, shows Jay-Z being shot and killed.",
+      "bpm": 86,
+      "key": "E minor"
+    },
+    "2L9dSE3LQDf7XrMIXR3BVW": {
+      "title": "The Big Beat",
+      "artist": "Billy Squier",
+      "year": 1980,
+      "genre": "Rock",
+      "producers": ["Eddie Offord"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "1L0kY3ZWDEXkq43L8UyBTg", "element": "Break", "timestamp": "0:00", "confidence": 99 },
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Break", "timestamp": "5:25", "confidence": 88 }
+      ],
+      "trivia": "Billy Squier's drum-centric workout from his debut album was an immediate favourite in hip-hop DJ culture even before the hip-hop era properly began. The massive, punchy drum sound in the breakdown section has appeared on records ranging from Jay-Z to The Beastie Boys to Public Enemy. Squier himself has expressed ambivalence about being known primarily as a sample source.",
+      "bpm": 104,
+      "key": "E minor"
+    },
+    "4y9jKwFw8Wd3oJANxDXCJz": {
+      "title": "Friends",
+      "artist": "Whodini",
+      "year": 1984,
+      "genre": "Hip-Hop",
+      "producers": ["Larry Smith"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "5Z01UMMf7V1o0MzF86s6WJ", "element": "Melody", "timestamp": "0:08", "confidence": 78 },
+        { "spotifyId": "6rPO02ozF3bM7NnOV4h6s2", "element": "Drum Pattern", "timestamp": "0:00", "confidence": 72 }
+      ],
+      "trivia": "Whodini's 'Friends' was one of the first hip-hop tracks to deal thoughtfully with the complexity of human relationships rather than braggadocio. Larry Smith's production — built on synthesizers rather than live instruments — pointed the way toward electronic hip-hop production. The track's meditation on false friends resonated deeply with hip-hop culture and has been referenced and sampled by dozens of artists.",
+      "bpm": 100,
+      "key": "C minor"
+    },
+    "2tVDOzmIrREfBBFOxrAm7R": {
+      "title": "Rapper's Delight",
+      "artist": "Sugarhill Gang",
+      "year": 1979,
+      "genre": "Hip-Hop",
+      "producers": ["Sylvia Robinson"],
+      "sampledFrom": [
+        { "spotifyId": "6h7pOBJVvGBLxMFr0uyELX", "element": "Bass Line", "timestamp": "0:00", "confidence": 99 },
+        { "spotifyId": "6h7pOBJVvGBLxMFr0uyELX", "element": "Melody", "timestamp": "0:08", "confidence": 97 }
+      ],
+      "sampledBy": [],
+      "trivia": "The first hip-hop single to break into the Top 40, 'Rapper's Delight' brought hip-hop to a mainstream audience for the first time in 1979. The Sugarhill Gang used a live band to recreate Chic's 'Good Times' bass line rather than directly sampling it — a common practice in early hip-hop before sampling technology became affordable. The track's 14-minute runtime made it the longest charting single in years.",
+      "bpm": 116,
+      "key": "F major"
+    },
+    "6h7pOBJVvGBLxMFr0uyELX": {
+      "title": "Good Times",
+      "artist": "Chic",
+      "year": 1979,
+      "genre": "Funk",
+      "producers": ["Nile Rodgers", "Bernard Edwards"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "2tVDOzmIrREfBBFOxrAm7R", "element": "Bass Line", "timestamp": "0:00", "confidence": 99 }
+      ],
+      "trivia": "Nile Rodgers and Bernard Edwards crafted one of the most perfect bass lines in pop music history for 'Good Times.' The track's bottom-end groove was immediately commandeered by the nascent hip-hop scene, appearing on the first major rap hit within weeks of its release. The bass line's influence on both disco and hip-hop makes it one of the most important recordings of the late 1970s.",
+      "bpm": 116,
+      "key": "F major"
+    },
+    "1uNFoZAHBGtllmzznpCI3S": {
+      "title": "The Message",
+      "artist": "Grandmaster Flash and the Furious Five",
+      "year": 1982,
+      "genre": "Hip-Hop",
+      "producers": ["Ed Fletcher", "Melle Mel", "Jiggs Chase", "Sylvia Robinson"],
+      "sampledFrom": [],
+      "sampledBy": [],
+      "trivia": "'The Message' redefined hip-hop's subject matter by bringing unflinching street-level social commentary into a genre previously dominated by party records. Melle Mel's detailed, visceral account of ghetto poverty — 'It's like a jungle sometimes it makes me wonder how I keep from goin' under' — remains one of the most powerful performances in rap history. The track proved hip-hop could be a vehicle for serious artistic and social statement.",
+      "bpm": 100,
+      "key": "A minor"
+    },
+    "4T1JkLkHpyBGoR3NuvNmCk": {
+      "title": "Children's Story",
+      "artist": "Slick Rick",
+      "year": 1988,
+      "genre": "Hip-Hop",
+      "producers": ["Slick Rick", "Hank Shocklee"],
+      "sampledFrom": [
+        { "spotifyId": "4OBJLgvLkGCBLRZBL7wkYQ", "element": "Break", "timestamp": "1:22", "confidence": 91 }
+      ],
+      "sampledBy": [],
+      "trivia": "Slick Rick's masterful storytelling on 'Children's Story' — using multiple character voices and a detailed narrative arc — set the template for hip-hop as cinematic fiction. The Bob James-derived beat gives the track its jazzy, sophisticated feel. Rick's vocal performances demonstrated that hip-hop could accommodate theatrical, character-based performance styles.",
+      "bpm": 92,
+      "key": "D minor"
+    },
+    "6rPO02ozF3bM7NnOV4h6G2": {
+      "title": "Passin' Me By",
+      "artist": "The Pharcyde",
+      "year": 1992,
+      "genre": "Hip-Hop",
+      "producers": ["J-Swift"],
+      "sampledFrom": [
+        { "spotifyId": "5RqSsdzTNPX9BPflWxBbT8", "element": "Melody", "timestamp": "0:08", "confidence": 86 },
+        { "spotifyId": "4OBJLgvLkGCBLRZBL7wkYQ", "element": "Break", "timestamp": "1:22", "confidence": 89 }
+      ],
+      "sampledBy": [],
+      "trivia": "J-Swift's layered, jazz-influenced production on 'Passin' Me By' exemplifies the Native Tongues approach to hip-hop production — finding beauty and vulnerability in everyday experiences. The Michael McDonald-derived melody adds a melancholy undertone to the track's confessional lyrics about romantic rejection.",
+      "bpm": 91,
+      "key": "A minor"
+    },
+    "3q8mB8BkOTMPWXYsGaHFa7": {
+      "title": "Electric Relaxation",
+      "artist": "A Tribe Called Quest",
+      "year": 1993,
+      "genre": "Hip-Hop",
+      "producers": ["Q-Tip", "Ali Shaheed Muhammad"],
+      "sampledFrom": [
+        { "spotifyId": "5FBeaWBfWbOGaQ4aBXE7sD", "element": "Melody", "timestamp": "0:00", "confidence": 87 },
+        { "spotifyId": "4OBJLgvLkGCBLRZBL7wkYQ", "element": "Break", "timestamp": "1:22", "confidence": 90 }
+      ],
+      "sampledBy": [],
+      "trivia": "Built around a Roy Ayers-derived loop and a Bob James drum break, 'Electric Relaxation' is one of ATCQ's most beloved tracks, featuring Q-Tip and Phife Dawg at their most relaxed and playful. The track's warm, jazzy production perfectly captures the Native Tongues aesthetic of hip-hop as sophisticated, feel-good music for thinking people.",
+      "bpm": 90,
+      "key": "E-flat major"
+    },
+    "5JDd6FSMhJcVkPHs5BMGAZ": {
+      "title": "Impeach the President",
+      "artist": "The Honey Drippers",
+      "year": 1973,
+      "genre": "Funk",
+      "producers": ["Roy C"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "3oKIPTwMz20vBMGQdRx8NF", "element": "Drum Break", "timestamp": "0:02", "confidence": 94 },
+        { "spotifyId": "1hR0fIFK2qRG3f3RF70pb7", "element": "Drum Break", "timestamp": "0:15", "confidence": 88 }
+      ],
+      "trivia": "The Honey Drippers' drum break is one of the most recognizable in hip-hop history, used on records from N.W.A. to Nas. The track was recorded as a political protest against Nixon but its cultural legacy is primarily as one of crate digging's most treasured sources. The simple, unadorned drum pattern has a clarity and punch that makes it endlessly versatile.",
+      "bpm": 98,
+      "key": "C major"
+    },
+    "0qgGzBDwU6YJNKGBo2ipYt": {
+      "title": "Think (About It)",
+      "artist": "Lyn Collins",
+      "year": 1972,
+      "genre": "Funk",
+      "producers": ["James Brown"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "6rPO02ozF3bM7NnOV4h6s2", "element": "Vocal/Hook", "timestamp": "0:06", "confidence": 92 },
+        { "spotifyId": "3oKIPTwMz20vBMGQdRx8NF", "element": "Vocal/Hook", "timestamp": "1:20", "confidence": 89 }
+      ],
+      "trivia": "Produced by James Brown, Lyn Collins's 'Think (About It)' contains the iconic 'Woo! Yeah!' vocal break that has appeared in more hip-hop records than almost any other sample. The shriek — an expression of pure, uninhibited gospel intensity — has become the signature sound of hip-hop's debt to funk and soul, appearing on records from De La Soul to The Prodigy.",
+      "bpm": 112,
+      "key": "C major"
+    },
+    "5gWp9QIlOEPVKxXrFOPGpD": {
+      "title": "Amen, Brother",
+      "artist": "The Winstons",
+      "year": 1969,
+      "genre": "Funk",
+      "producers": ["Richard L. Spencer"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "4S0MKBGJpnhHEWnioqETm5", "element": "Drum Break", "timestamp": "1:26", "confidence": 96 },
+        { "spotifyId": "5gx0C0sLGFVn3jKvBxHvx2", "element": "Drum Pattern", "timestamp": "1:26", "confidence": 94 }
+      ],
+      "trivia": "Gregory Coleman's six-second drum break in 'Amen, Brother' — known as the Amen break — is arguably the most influential musical passage in modern music history. The break formed the foundation of jungle and drum-and-bass music, and has appeared in thousands of recordings. Tragically, Coleman died homeless and in poverty, never receiving royalties for the most sampled beat in history.",
+      "bpm": 136,
+      "key": "C major"
+    },
+    "8JNkE3VxBoCqpNHiMkPX0A": {
+      "title": "Give It Up or Turnit a Loose",
+      "artist": "James Brown",
+      "year": 1969,
+      "genre": "Funk",
+      "producers": ["James Brown"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "6rPO02ozF3bM7NnOV4h6H2", "element": "Drum Pattern", "timestamp": "0:04", "confidence": 91 },
+        { "spotifyId": "6rPO02ozF3bM7NnOV4h6s2", "element": "Break", "timestamp": "0:16", "confidence": 86 }
+      ],
+      "trivia": "One of James Brown's most energetically raw live recordings, 'Give It Up or Turnit a Loose' features Brown and the JBs at their most stripped-down and percussive. The track's interlocking rhythmic parts have made it a favourite among break-collectors, and its influence on the JB's tradition of minimal, groove-centered funk is immeasurable.",
+      "bpm": 108,
+      "key": "C minor"
+    },
+    "1dTNKNDCx53WyFqvIQgjMX": {
+      "title": "Bonita Applebum",
+      "artist": "A Tribe Called Quest",
+      "year": 1990,
+      "genre": "Hip-Hop",
+      "producers": ["Q-Tip", "Ali Shaheed Muhammad"],
+      "sampledFrom": [
+        { "spotifyId": "5FBeaWBfWbOGaQ4aBXE7sD", "element": "Melody", "timestamp": "0:00", "confidence": 97 },
+        { "spotifyId": "4IhJpXxNZFkB3JGCR19mEN", "element": "Melody", "timestamp": "0:22", "confidence": 86 }
+      ],
+      "sampledBy": [],
+      "trivia": "One of ATCQ's earliest releases, 'Bonita Applebum' established the jazz-rap blueprint that would define the Native Tongues movement. Q-Tip's gentle, romantic delivery over mellow jazz samples demonstrated that hip-hop could be tender and nuanced. The song remains one of the most beloved examples of the jazz-rap fusion genre.",
+      "bpm": 94,
+      "key": "E-flat major"
+    },
+    "6rPO02ozF3bM7NnOV4h6H2": {
+      "title": "Express Yourself",
+      "artist": "N.W.A.",
+      "year": 1988,
+      "genre": "Hip-Hop",
+      "producers": ["Dr. Dre"],
+      "sampledFrom": [
+        { "spotifyId": "1xh5NwpOuRoYvYBvt2E3iT", "element": "Drum Pattern", "timestamp": "0:08", "confidence": 92 },
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Break", "timestamp": "5:25", "confidence": 88 },
+        { "spotifyId": "8JNkE3VxBoCqpNHiMkPX0A", "element": "Drum Pattern", "timestamp": "0:04", "confidence": 91 },
+        { "spotifyId": "1GbKqJGOGNxaU7B6M4Jxfd", "element": "Horns", "timestamp": "0:06", "confidence": 83 }
+      ],
+      "sampledBy": [],
+      "trivia": "Dr. Dre famously declared in the lyrics that he didn't need to get high to make his music — and notably, 'Express Yourself' is one of the rare N.W.A. tracks that contains no drug or alcohol references. Built on a Sly & the Family Stone interpolation, the track demonstrates Dre's ability to craft compelling, rhythmically sophisticated beats even before he had access to advanced sampling technology.",
+      "bpm": 98,
+      "key": "G minor"
+    },
+    "2h5XE6P3Fj8dPdKTMhg4dv": {
+      "title": "Paper Thin",
+      "artist": "MC Lyte",
+      "year": 1988,
+      "genre": "Hip-Hop",
+      "producers": ["Audio Two"],
+      "sampledFrom": [
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Break", "timestamp": "5:25", "confidence": 93 }
+      ],
+      "sampledBy": [],
+      "trivia": "MC Lyte's debut single established her as one of hip-hop's most authoritative female voices at just 16 years old. The Funky Drummer-derived beat gives the track a stripped-down intensity that mirrors the directness of Lyte's lyrics. The song remains a landmark in the history of female hip-hop artists.",
+      "bpm": 96,
+      "key": "C minor"
+    },
+    "7PNxsK9GhNJfDRqONomxpW": {
+      "title": "Around the Way Girl",
+      "artist": "LL Cool J",
+      "year": 1990,
+      "genre": "Hip-Hop",
+      "producers": ["Marley Marl"],
+      "sampledFrom": [
+        { "spotifyId": "2Dek5WEoFtWAOOR8nBQGbq", "element": "Drum Break", "timestamp": "5:25", "confidence": 95 },
+        { "spotifyId": "1xh5NwpOuRoYvYBvt2E3iT", "element": "Melody", "timestamp": "0:12", "confidence": 84 }
+      ],
+      "sampledBy": [],
+      "trivia": "Marley Marl's production on 'Around the Way Girl' is a classic example of golden-era New York hip-hop — crisp, sample-laden, and built around the Funky Drummer break. LL Cool J's romantic subject matter was deliberately designed to expand his audience beyond hardcore hip-hop fans, and the track became one of his biggest crossover hits.",
+      "bpm": 98,
+      "key": "C minor"
+    },
+    "3PJXX78Cqr5i3PlMInLuaT": {
+      "title": "The Breaks",
+      "artist": "Kurtis Blow",
+      "year": 1980,
+      "genre": "Hip-Hop",
+      "producers": ["J.B. Moore", "Robert Ford Jr."],
+      "sampledFrom": [
+        { "spotifyId": "6h7pOBJVvGBLxMFr0uyELX", "element": "Bass Line", "timestamp": "0:10", "confidence": 88 }
+      ],
+      "sampledBy": [],
+      "trivia": "The first gold-certified rap single, 'The Breaks' was a breakthrough moment for hip-hop as a commercially viable genre. Kurtis Blow's call-and-response structure and the crowd-participation hook made it one of the first genuinely populist hip-hop records. The track's success encouraged major labels to begin investing in rap music.",
+      "bpm": 109,
+      "key": "F major"
+    },
+    "2V65y3PX4DkBPSyGnB3Gqw": {
+      "title": "Tramp",
+      "artist": "Lowell Fulson",
+      "year": 1967,
+      "genre": "R&B",
+      "producers": ["Marc Gordon"],
+      "sampledFrom": [],
+      "sampledBy": [],
+      "trivia": "Lowell Fulson's 'Tramp' was one of the great put-down songs of the 1960s R&B era, featuring a call-and-response structure with Otis Redding and Carla Thomas on their celebrated duet version. The track's slinky, laid-back groove made it an obvious target for hip-hop producers working in a slow, funky style.",
+      "bpm": 88,
+      "key": "G minor"
+    },
+    "5k4vCi1VZBbWCfJHUkDlN9": {
+      "title": "Still D.R.E.",
+      "artist": "Dr. Dre",
+      "year": 1999,
+      "genre": "Hip-Hop",
+      "producers": ["Dr. Dre", "Scott Storch"],
+      "sampledFrom": [
+        { "spotifyId": "5FBeaWBfWbOGaQ4aBXE7sD", "element": "Melody", "timestamp": "0:04", "confidence": 86 }
+      ],
+      "sampledBy": [],
+      "trivia": "Scott Storch co-wrote the iconic piano line that opens 'Still D.R.E.,' and the dispute over songwriting credits contributed to his departure from Aftermath Entertainment. Jay-Z wrote the lyrics as a favour to Dre, and Snoop Dogg's verse was added later. The track marked Dr. Dre's return to music after a six-year hiatus and remains one of his signature songs.",
+      "bpm": 92,
+      "key": "E-flat major"
+    },
+    "1GbKqJGOGNxaU7B6M4Jxfd": {
+      "title": "The Grunt",
+      "artist": "The J.B.'s",
+      "year": 1970,
+      "genre": "Funk",
+      "producers": ["James Brown"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "6rPO02ozF3bM7NnOV4h6s2", "element": "Horns", "timestamp": "0:22", "confidence": 80 },
+        { "spotifyId": "6rPO02ozF3bM7NnOV4h6H2", "element": "Horns", "timestamp": "0:06", "confidence": 83 }
+      ],
+      "trivia": "The J.B.'s were James Brown's backing band and one of the tightest funk units ever assembled. Their instrumental recordings are a treasure trove for hip-hop producers, offering pristine, isolated horn and rhythm section parts. Maceo Parker, Fred Wesley, and Bootsy Collins all contributed to the band's extraordinary run of recordings in the early 1970s.",
+      "bpm": 108,
+      "key": "D minor"
+    },
+    "0vFDMJr6GlCh9sFVGInwPW": {
+      "title": "It's Just Begun",
+      "artist": "Jimmy Castor Bunch",
+      "year": 1972,
+      "genre": "Funk",
+      "producers": ["Jimmy Castor"],
+      "sampledFrom": [],
+      "sampledBy": [
+        { "spotifyId": "4ACGHy1YGI8tqKk6lGXQF3", "element": "Drum Break", "timestamp": "0:14", "confidence": 88 },
+        { "spotifyId": "6Uq9az0CBuKSMuIhKOORBM", "element": "Drum Break", "timestamp": "0:14", "confidence": 82 }
+      ],
+      "trivia": "The opening drum break of 'It's Just Begun' — featuring a drum fill that builds into a full groove — has been one of break-collectors' most sought-after finds since the earliest days of hip-hop DJing. The track's fusion of jazz, Latin rhythms, and funk gives it a unique sonic palette that translates beautifully into sample contexts.",
+      "bpm": 103,
+      "key": "G minor"
+    },
+    "3SLt1ORi6SHjEq0GgVHYTq": {
+      "title": "Shook Ones Pt. II",
+      "artist": "Mobb Deep",
+      "year": 1995,
+      "genre": "Hip-Hop",
+      "producers": ["Havoc"],
+      "sampledFrom": [
+        { "spotifyId": "4OBJLgvLkGCBLRZBL7wkYQ", "element": "Break", "timestamp": "1:22", "confidence": 94 },
+        { "spotifyId": "5tBfdGPL9KcCi6yTsK9P5D", "element": "Melody", "timestamp": "0:12", "confidence": 87 }
+      ],
+      "sampledBy": [],
+      "trivia": "Havoc built 'Shook Ones Pt. II' around a chopped and pitch-shifted piano sample that created one of the most menacing, claustrophobic beats in hip-hop history. Prodigy's verse — particularly the line 'I got you stuck off the realness' — is frequently cited as one of the greatest verses ever recorded. The track's production perfectly captures the paranoid atmosphere of mid-90s Queensbridge, New York.",
+      "bpm": 87,
+      "key": "D minor"
+    },
+    "6wBZYCISbYUgGFMHzGf9ZQ": {
+      "title": "Halftime",
+      "artist": "Nas",
+      "year": 1992,
+      "genre": "Hip-Hop",
+      "producers": ["Large Professor"],
+      "sampledFrom": [
+        { "spotifyId": "2RlgNHKcydI9sayD2Df2xp", "element": "Drum Break", "timestamp": "0:02", "confidence": 91 },
+        { "spotifyId": "4OBJLgvLkGCBLRZBL7wkYQ", "element": "Break", "timestamp": "1:22", "confidence": 88 }
+      ],
+      "sampledBy": [],
+      "trivia": "Nas's debut single — recorded when he was just 17 years old — announced the arrival of one of hip-hop's most gifted lyricists. Large Professor's production, built on a Skull Snaps break, has an immediacy and urgency that matches Nas's youthful intensity. The track appeared on the Zebrahead movie soundtrack before Illmatic was released.",
+      "bpm": 95,
+      "key": "G minor"
+    }
+  }
+}

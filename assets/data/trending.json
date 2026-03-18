@@ -1,0 +1,263 @@
+{
+  "sampleOfTheDay": {
+    "id": "2Dek5WEoFtWAOOR8nBQGbq",
+    "title": "Funky Drummer",
+    "artist": "James Brown",
+    "album": "In the Jungle Groove",
+    "year": 1970,
+    "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273d6a47fabc64d7fa78b40c4ed",
+    "previewUrl": null,
+    "spotifyUrl": "https://open.spotify.com/track/2Dek5WEoFtWAOOR8nBQGbq",
+    "genre": "Funk",
+    "bpm": 108
+  },
+  "sampleOfTheDayTrivia": "The 'Funky Drummer' break — played by Clyde Stubblefield at around 5:21 in the song — is the most sampled drum break in recorded history. It appears in over 1,000 songs, from Public Enemy's 'Fight the Power' to albums by LL Cool J, N.W.A, and Janet Jackson. Stubblefield himself never received songwriting credits or royalties.",
+  "mostSampled": [
+    {
+      "id": "6dcx4IFxGIWatxSCxSmqSV",
+      "title": "Funky Drummer",
+      "artist": "James Brown",
+      "album": "In the Jungle Groove",
+      "year": 1970,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273d6a47fabc64d7fa78b40c4ed",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/6dcx4IFxGIWatxSCxSmqSV",
+      "genre": "Funk",
+      "bpm": 108
+    },
+    {
+      "id": "3kcRByRiU1gPMKLloVRVhy",
+      "title": "Amen Brother",
+      "artist": "The Winstons",
+      "album": "Color Him Father",
+      "year": 1969,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273ae4c11815b3a07c9c21c00d1",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/3kcRByRiU1gPMKLloVRVhy",
+      "genre": "Soul",
+      "bpm": 136
+    },
+    {
+      "id": "7tFiyTwD0nx5a1eklYtX2J",
+      "title": "Apache (Jump On It)",
+      "artist": "The Incredible Bongo Band",
+      "album": "Bongo Rock",
+      "year": 1973,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b2732c6e5c4d23a31a86e6cac66f",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/7tFiyTwD0nx5a1eklYtX2J",
+      "genre": "Funk",
+      "bpm": 105
+    },
+    {
+      "id": "4uLU6hMCjMI75M1A2tKUQC",
+      "title": "Think (About It)",
+      "artist": "Lyn Collins",
+      "album": "Think (About It)",
+      "year": 1972,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273c0f8a58e4d4c4e67d2e5c7f1",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/4uLU6hMCjMI75M1A2tKUQC",
+      "genre": "Funk",
+      "bpm": 104
+    },
+    {
+      "id": "5nujrmhLynf4yMoMtj8AQF",
+      "title": "Nautilus",
+      "artist": "Bob James",
+      "album": "One",
+      "year": 1974,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273d8b78bb5e5b78a3e98a2eb2f",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/5nujrmhLynf4yMoMtj8AQF",
+      "genre": "Jazz-Funk",
+      "bpm": 97
+    },
+    {
+      "id": "2ctrSXnHBFIR6SG4bbLfxL",
+      "title": "Atomic Dog",
+      "artist": "George Clinton",
+      "album": "Computer Games",
+      "year": 1982,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273e3a78cd84bfe68e21f99d06e",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/2ctrSXnHBFIR6SG4bbLfxL",
+      "genre": "Funk",
+      "bpm": 110
+    }
+  ],
+  "deepestRabbitHoles": [
+    {
+      "id": "3qT4bUD1MaWpGrTwcvxkk3",
+      "title": "C.R.E.A.M.",
+      "artist": "Wu-Tang Clan",
+      "album": "Enter the Wu-Tang (36 Chambers)",
+      "year": 1993,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b27395d7b20a4d9cca4e37bf0e9c",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvxkk3",
+      "genre": "Hip-Hop",
+      "bpm": 82
+    },
+    {
+      "id": "0Q7aMdedNHjSonLnFvQTnx",
+      "title": "Stronger",
+      "artist": "Kanye West",
+      "album": "Graduation",
+      "year": 2007,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b2732a7db835b912dc5014bd37f4",
+      "previewUrl": "https://p.scdn.co/mp3-preview/sample",
+      "spotifyUrl": "https://open.spotify.com/track/0Q7aMdedNHjSonLnFvQTnx",
+      "genre": "Hip-Hop",
+      "bpm": 104
+    },
+    {
+      "id": "2LZ9gBTTmPiANHvBNLNqNm",
+      "title": "Gangsta's Paradise",
+      "artist": "Coolio ft. L.V.",
+      "album": "Gangsta's Paradise",
+      "year": 1995,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273de06a4f9e1a9c5ac90b67e16",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/2LZ9gBTTmPiANHvBNLNqNm",
+      "genre": "Hip-Hop",
+      "bpm": 90
+    },
+    {
+      "id": "5RWLpqpxG0mUhZuIFn9nnl",
+      "title": "Stan",
+      "artist": "Eminem",
+      "album": "The Marshall Mathers LP",
+      "year": 2000,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b2736ca5c90113b30c3c43ffb8f4",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/5RWLpqpxG0mUhZuIFn9nnl",
+      "genre": "Hip-Hop",
+      "bpm": 75
+    },
+    {
+      "id": "6e7jFqXsyqFw0dqsXv3k1J",
+      "title": "Harder, Better, Faster, Stronger",
+      "artist": "Daft Punk",
+      "album": "Discovery",
+      "year": 2001,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273b33d46dfa2f380303e5b2a59",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/6e7jFqXsyqFw0dqsXv3k1J",
+      "genre": "Electronic",
+      "bpm": 123
+    },
+    {
+      "id": "1xvkIBGDRnHbpWzIgHHfnx",
+      "title": "They Reminisce Over You (T.R.O.Y.)",
+      "artist": "Pete Rock & CL Smooth",
+      "album": "Mecca and the Soul Brother",
+      "year": 1992,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273a7c81a5e5c0d3b6e1e8a0a92",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/1xvkIBGDRnHbpWzIgHHfnx",
+      "genre": "Hip-Hop",
+      "bpm": 92
+    }
+  ],
+  "newConnections": [
+    {
+      "id": "7K3BhDMGwjNKaVWbTfW2bZ",
+      "title": "Gold Digger",
+      "artist": "Kanye West ft. Jamie Foxx",
+      "album": "Late Registration",
+      "year": 2005,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b2730c86de6e58c96b3c1a2d54d0",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/7K3BhDMGwjNKaVWbTfW2bZ",
+      "genre": "Hip-Hop",
+      "bpm": 88
+    },
+    {
+      "id": "6MJkj1MCNnByMRe35bVRg2",
+      "title": "Regulate",
+      "artist": "Warren G & Nate Dogg",
+      "album": "Regulate... G Funk Era",
+      "year": 1994,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273cf1e5ce9b4ec80b5f1a55c7e",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/6MJkj1MCNnByMRe35bVRg2",
+      "genre": "Hip-Hop",
+      "bpm": 102
+    },
+    {
+      "id": "1BxfuPKGuaTgP7aM0Ndbpx",
+      "title": "It Was a Good Day",
+      "artist": "Ice Cube",
+      "album": "The Predator",
+      "year": 1993,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273a2e76fe15b37a8d3e6b3e4a1",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/1BxfuPKGuaTgP7aM0Ndbpx",
+      "genre": "Hip-Hop",
+      "bpm": 96
+    },
+    {
+      "id": "3TGRqZ0a2l1LRblBkJoaDx",
+      "title": "Big Poppa",
+      "artist": "The Notorious B.I.G.",
+      "album": "Ready to Die",
+      "year": 1994,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273e7e76f39eb1dc5de69c8ab42",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/3TGRqZ0a2l1LRblBkJoaDx",
+      "genre": "Hip-Hop",
+      "bpm": 85
+    }
+  ],
+  "quickStarters": [
+    {
+      "id": "0Q7aMdedNHjSonLnFvQTnx",
+      "title": "Stronger",
+      "artist": "Kanye West",
+      "album": "Graduation",
+      "year": 2007,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b2732a7db835b912dc5014bd37f4",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/0Q7aMdedNHjSonLnFvQTnx",
+      "genre": "Hip-Hop",
+      "bpm": 104
+    },
+    {
+      "id": "2LZ9gBTTmPiANHvBNLNqNm",
+      "title": "Gangsta's Paradise",
+      "artist": "Coolio ft. L.V.",
+      "album": "Gangsta's Paradise",
+      "year": 1995,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b273de06a4f9e1a9c5ac90b67e16",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/2LZ9gBTTmPiANHvBNLNqNm",
+      "genre": "Hip-Hop",
+      "bpm": 90
+    },
+    {
+      "id": "3qT4bUD1MaWpGrTwcvxkk3",
+      "title": "C.R.E.A.M.",
+      "artist": "Wu-Tang Clan",
+      "album": "Enter the Wu-Tang (36 Chambers)",
+      "year": 1993,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b27395d7b20a4d9cca4e37bf0e9c",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/3qT4bUD1MaWpGrTwcvxkk3",
+      "genre": "Hip-Hop",
+      "bpm": 82
+    },
+    {
+      "id": "5RWLpqpxG0mUhZuIFn9nnl",
+      "title": "Stan",
+      "artist": "Eminem",
+      "album": "The Marshall Mathers LP",
+      "year": 2000,
+      "albumArtUrl": "https://i.scdn.co/image/ab67616d0000b2736ca5c90113b30c3c43ffb8f4",
+      "previewUrl": null,
+      "spotifyUrl": "https://open.spotify.com/track/5RWLpqpxG0mUhZuIFn9nnl",
+      "genre": "Hip-Hop",
+      "bpm": 75
+    }
+  ]
+}
