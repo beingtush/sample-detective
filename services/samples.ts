@@ -2,6 +2,8 @@ import axios from 'axios';
 import { SAMPLE_API_BASE_URL } from '@/constants/api';
 import { getTrack } from '@/services/spotify';
 import type { RawDataset, RawSongData, Song, SampleConnection, SongDetail } from '@/types';
+import { getCachedSample, setCachedSample, buildCachedSongData } from './sampleCache';
+import { CachedSampleRef } from '@/types/cache';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const localDataset: RawDataset = require('@/assets/data/samples.json');
@@ -66,15 +68,57 @@ async function buildSampleConnection(
   }
 }
 
+function cachedRefToConnection(ref: CachedSampleRef, direction: 'sampled_from' | 'sampled_by'): SampleConnection {
+  return {
+    id: ref.spotifyId,
+    song: {
+      id: ref.spotifyId, title: ref.title, artist: ref.artist, album: '', year: ref.year,
+      albumArtUrl: ref.albumArtUrl ?? '', previewUrl: null,
+      spotifyUrl: `https://open.spotify.com/track/${ref.spotifyId}`, genre: '',
+    },
+    direction, element: ref.element, confidence: ref.confidence ?? 0, timestamp: ref.timestamp,
+  };
+}
+
+function songDetailToCacheRefs(connections: SampleConnection[]): CachedSampleRef[] {
+  return connections.map((c) => ({
+    spotifyId: c.song.id, title: c.song.title, artist: c.song.artist, year: c.song.year,
+    albumArtUrl: c.song.albumArtUrl, element: c.element, timestamp: c.timestamp, confidence: c.confidence,
+  }));
+}
+
 export async function getSampleData(spotifyId: string): Promise<SongDetail> {
+  // Check Firestore cache first
+  const cached = await getCachedSample(spotifyId);
+  if (cached) {
+    const song = await resolveSong(spotifyId, {
+      title: cached.title, artist: cached.artist, year: cached.year, genre: cached.genre,
+      producers: cached.producers, sampledFrom: [], sampledBy: [],
+      bpm: cached.bpm, key: cached.key,
+    });
+    const sampledFrom = cached.sampledFrom.map((ref) => cachedRefToConnection(ref, 'sampled_from'));
+    const sampledBy = cached.sampledBy.map((ref) => cachedRefToConnection(ref, 'sampled_by'));
+    return { song, producers: cached.producers, sampledFrom, sampledBy, trivia: cached.trivia, totalConnections: sampledFrom.length + sampledBy.length };
+  }
+
   // Try live scraper API first (Week 6 stretch goal)
   if (SAMPLE_API_BASE_URL) {
     try {
       const res = await axios.get<SongDetail>(`${SAMPLE_API_BASE_URL}/api/samples`, {
-        params: { id: spotifyId },
-        timeout: 5000,
+        params: { id: spotifyId }, timeout: 5000,
       });
-      return res.data;
+      const scraperResult = res.data;
+      // Fire-and-forget cache write
+      setCachedSample(spotifyId, buildCachedSongData({
+        title: scraperResult.song.title, artist: scraperResult.song.artist,
+        year: scraperResult.song.year, genre: scraperResult.song.genre,
+        producers: scraperResult.producers,
+        sampledFrom: songDetailToCacheRefs(scraperResult.sampledFrom),
+        sampledBy: songDetailToCacheRefs(scraperResult.sampledBy),
+        trivia: scraperResult.trivia, bpm: scraperResult.song.bpm,
+        key: scraperResult.song.key, source: 'scraper',
+      }));
+      return scraperResult;
     } catch {
       // Fall through to local dataset
     }
