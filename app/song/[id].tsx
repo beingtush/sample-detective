@@ -1,13 +1,13 @@
 import React, { useEffect, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
-import { useLocalSearchParams, useNavigation } from 'expo-router';
+import { useLocalSearchParams, useNavigation, useRouter } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
 import { SongHero } from '@/components/song/SongHero';
 import { SongHeroSkeleton } from '@/components/ui/LoadingSkeleton';
-import { SampleList } from '@/components/song/SampleList';
+import { SampleChain } from '@/components/song/SampleChain';
+import { useSampleChain } from '@/hooks/useSampleChain';
 import { ProducerCredits } from '@/components/song/ProducerCredits';
 import { TriviaCard } from '@/components/song/TriviaCard';
-import { useSampleData } from '@/hooks/useSampleData';
 import { useCrateStore } from '@/stores/crateStore';
 import { useAuthStore } from '@/stores/authStore';
 import { getTrack, getAudioFeatures } from '@/services/spotify';
@@ -17,11 +17,20 @@ import type { Song } from '@/types';
 export default function SongDetailScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const navigation = useNavigation();
+  const router = useRouter();
 
   const [song, setSong] = useState<Song | null>(null);
   const [songError, setSongError] = useState<string | null>(null);
 
-  const { data: sampleDetail, isLoading: samplesLoading, error: samplesError, retry } = useSampleData(id ?? null);
+  const {
+    nodes,
+    ribbons,
+    detail: sampleDetail,
+    isLoadingL1,
+    isLoadingL2,
+    error: sampleError,
+    retry: retrySamples,
+  } = useSampleChain(id);
   const { isInCrate, addToCrate, removeFromCrate } = useCrateStore();
   const { user } = useAuthStore();
 
@@ -114,21 +123,17 @@ export default function SongDetailScreen() {
       )}
 
       {/* Sample connections */}
-      <SampleList
-        sampledFrom={sampleDetail?.sampledFrom ?? []}
-        sampledBy={sampleDetail?.sampledBy ?? []}
-        isLoading={samplesLoading}
+      <SampleChain
+        nodes={nodes}
+        ribbons={ribbons}
+        isLoadingL1={isLoadingL1}
+        isLoadingL2={isLoadingL2}
+        error={sampleError}
+        totalConnections={sampleDetail?.totalConnections ?? 0}
+        onSongPress={(songId) => router.push(`/song/${songId}`)}
+        onViewFullChain={() => router.push(`/song/chain/${id}`)}
+        onRetry={retrySamples}
       />
-
-      {/* Error state for samples */}
-      {samplesError && !samplesLoading && (
-        <View style={{ alignItems: 'center', paddingHorizontal: 20, paddingTop: 8, gap: 8 }}>
-          <Text style={{ color: colors.textMuted, fontSize: 13 }}>Could not load sample connections.</Text>
-          <Pressable onPress={retry}>
-            <Text style={{ color: colors.primary, fontSize: 13, fontWeight: '600' }}>Retry</Text>
-          </Pressable>
-        </View>
-      )}
 
       {/* Trivia */}
       {sampleDetail?.trivia ? (
