@@ -1,5 +1,6 @@
 module.exports = {
   preset: 'jest-expo',
+  setupFiles: ['<rootDir>/__tests__/jestSetupEagerExpoGlobals.js'],
   setupFilesAfterEnv: ['<rootDir>/__tests__/setup.ts'],
   testPathIgnorePatterns: ['/node_modules/', '/dist/', '/__tests__/setup\\.ts$'],
   moduleNameMapper: {
