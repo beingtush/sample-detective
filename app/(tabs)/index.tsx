@@ -1,5 +1,6 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
+  ActivityIndicator,
   FlatList,
   Keyboard,
   Pressable,
@@ -19,7 +20,25 @@ import { useSearchStore } from '@/stores/searchStore';
 import { useDebounce } from '@/hooks/useDebounce';
 import { searchTracks } from '@/services/spotify';
 import { colors } from '@/constants/theme';
+import { querySamplesByGenreAndEra } from '@/services/sampleCache';
+import type { NormalizedGenre, CachedSongData } from '@/types/cache';
 import type { Song } from '@/types';
+
+const GENRES: Array<{ id: NormalizedGenre; label: string; icon: string }> = [
+  { id: 'hip-hop', label: 'Hip-Hop', icon: 'mic-outline' },
+  { id: 'electronic', label: 'Electronic', icon: 'pulse-outline' },
+  { id: 'soul-funk', label: 'Soul/Funk', icon: 'musical-notes-outline' },
+  { id: 'rock', label: 'Rock', icon: 'flash-outline' },
+  { id: 'pop', label: 'Pop', icon: 'star-outline' },
+];
+
+const DECADES = [
+  { label: '70s', start: 1970, end: 1979 },
+  { label: '80s', start: 1980, end: 1989 },
+  { label: '90s', start: 1990, end: 1999 },
+  { label: '00s', start: 2000, end: 2009 },
+  { label: '10s', start: 2010, end: 2019 },
+];
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const trendingData = require('@/assets/data/trending.json');
@@ -31,6 +50,26 @@ export default function DiscoverScreen() {
 
   const debouncedQuery = useDebounce(query, 300);
   const [refreshing, setRefreshing] = React.useState(false);
+  const [selectedGenre, setSelectedGenre] = useState<NormalizedGenre | null>(null);
+  const [selectedDecade, setSelectedDecade] = useState<{ start: number; end: number } | null>(null);
+  const [browseResults, setBrowseResults] = useState<Array<{ spotifyId: string; data: CachedSongData }>>([]);
+  const [isBrowsing, setIsBrowsing] = useState(false);
+
+  useEffect(() => {
+    if (!selectedGenre) {
+      setBrowseResults([]);
+      return;
+    }
+    setIsBrowsing(true);
+    querySamplesByGenreAndEra(
+      selectedGenre,
+      selectedDecade?.start,
+      selectedDecade?.end,
+    ).then((results) => {
+      setBrowseResults(results);
+      setIsBrowsing(false);
+    });
+  }, [selectedGenre, selectedDecade]);
 
   useEffect(() => {
     if (!debouncedQuery.trim()) {
@@ -118,6 +157,115 @@ export default function DiscoverScreen() {
               refreshControl={<RefreshControl refreshing={refreshing} onRefresh={handleRefresh} tintColor={colors.primary} />}
               contentContainerStyle={{ paddingBottom: 20 }}
             >
+              {/* Genre Cards */}
+              <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ paddingHorizontal: 16, marginTop: 16 }}>
+                {GENRES.map((genre) => (
+                  <Pressable
+                    key={genre.id}
+                    onPress={() => setSelectedGenre(selectedGenre === genre.id ? null : genre.id)}
+                    style={{
+                      marginRight: 12,
+                      paddingHorizontal: 16,
+                      paddingVertical: 12,
+                      borderRadius: 12,
+                      flexDirection: 'row',
+                      alignItems: 'center',
+                      backgroundColor: selectedGenre === genre.id
+                        ? 'rgba(124, 58, 237, 0.2)'
+                        : 'rgba(255, 255, 255, 0.06)',
+                      borderWidth: 1,
+                      borderColor: selectedGenre === genre.id
+                        ? 'rgba(124, 58, 237, 0.4)'
+                        : 'rgba(255, 255, 255, 0.08)',
+                    }}
+                  >
+                    <Ionicons
+                      name={genre.icon as any}
+                      size={16}
+                      color={selectedGenre === genre.id ? '#7c3aed' : '#a0a0a0'}
+                    />
+                    <Text
+                      style={{
+                        marginLeft: 8,
+                        fontSize: 14,
+                        fontWeight: '500',
+                        color: selectedGenre === genre.id ? '#c084fc' : '#a0a0a0',
+                      }}
+                    >
+                      {genre.label}
+                    </Text>
+                  </Pressable>
+                ))}
+              </ScrollView>
+
+              {/* Decade Filter Pills */}
+              {selectedGenre && (
+                <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ paddingHorizontal: 16, marginTop: 8 }}>
+                  {DECADES.map((decade) => (
+                    <Pressable
+                      key={decade.label}
+                      onPress={() => setSelectedDecade(
+                        selectedDecade?.start === decade.start ? null : decade
+                      )}
+                      style={{
+                        marginRight: 8,
+                        paddingHorizontal: 12,
+                        paddingVertical: 6,
+                        borderRadius: 999,
+                        backgroundColor: selectedDecade?.start === decade.start
+                          ? 'rgba(245, 166, 35, 0.2)'
+                          : 'rgba(255, 255, 255, 0.04)',
+                        borderWidth: 1,
+                        borderColor: selectedDecade?.start === decade.start
+                          ? 'rgba(245, 166, 35, 0.4)'
+                          : 'rgba(255, 255, 255, 0.06)',
+                      }}
+                    >
+                      <Text
+                        style={{
+                          fontSize: 12,
+                          fontWeight: '500',
+                          color: selectedDecade?.start === decade.start ? '#f5a623' : '#606060',
+                        }}
+                      >
+                        {decade.label}
+                      </Text>
+                    </Pressable>
+                  ))}
+                </ScrollView>
+              )}
+
+              {/* Browse Results */}
+              {selectedGenre && (
+                <View style={{ marginTop: 16 }}>
+                  {isBrowsing ? (
+                    <ActivityIndicator size="small" color="#7c3aed" style={{ paddingVertical: 32 }} />
+                  ) : browseResults.length === 0 ? (
+                    <Text style={{ color: colors.textMuted, textAlign: 'center', paddingVertical: 32 }}>
+                      No songs found for this filter yet. Explore more songs to grow the database!
+                    </Text>
+                  ) : (
+                    browseResults.map((result) => (
+                      <Pressable
+                        key={result.spotifyId}
+                        onPress={() => router.push(`/song/${result.spotifyId}`)}
+                        style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingVertical: 12 }}
+                      >
+                        <View style={{ flex: 1 }}>
+                          <Text style={{ color: colors.textPrimary, fontWeight: '500' }} numberOfLines={1}>
+                            {result.data.title}
+                          </Text>
+                          <Text style={{ color: colors.textSecondary, fontSize: 12, marginTop: 2 }} numberOfLines={1}>
+                            {result.data.artist} · {result.data.year}
+                          </Text>
+                        </View>
+                        <Ionicons name="chevron-forward" size={16} color="#606060" />
+                      </Pressable>
+                    ))
+                  )}
+                </View>
+              )}
+
               {/* Recent searches */}
               {showHistory && (
                 <View style={{ paddingHorizontal: 20, marginBottom: 24 }}>
