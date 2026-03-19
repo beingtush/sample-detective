@@ -1,14 +1,28 @@
 export const colors = {
-  background: '#0a0a0a',
-  surface: '#141414',
-  surfaceElevated: '#1e1e1e',
-  border: '#2a2a2a',
+  // Surface levels (Crate Digger Noir)
+  backgroundDeep: '#0a0a0a',
+  background: '#0e0e0e',
+  surfaceDim: '#131313',
+  surface: '#1c1b1b',
+  surfaceHigh: '#201f1f',
+  surfaceHighest: '#2a2a2a',
+  surfaceElevated: '#353534',
+  border: 'rgba(255,255,255,0.1)',
+  borderSubtle: 'rgba(255,255,255,0.05)',
+  // Primary (Amber/Gold)
   primary: '#f5a623',
-  primaryDark: '#c47d0e',
-  accent: '#7c3aed',
-  textPrimary: '#ffffff',
-  textSecondary: '#a0a0a0',
+  primaryLight: '#ffc880',
+  primaryContainer: '#f5a623',
+  // Secondary (Purple)
+  accent: '#6001d1',
+  accentLight: '#d2bbff',
+  secondaryContainer: '#6001d1',
+  // Text
+  textPrimary: '#e5e2e1',
+  textSecondary: '#9ca3af',
   textMuted: '#606060',
+  onSurfaceVariant: '#d7c3ae',
+  // Status
   success: '#22c55e',
   error: '#ef4444',
   warning: '#f59e0b',
@@ -22,6 +36,13 @@ export const colors = {
 } as const;
 
 export const typography = {
+  // Font families
+  headlineFamily: 'PlusJakartaSans_700Bold',
+  headlineFamilyBlack: 'PlusJakartaSans_800ExtraBold',
+  bodyFamily: 'Manrope_400Regular',
+  bodyFamilyMedium: 'Manrope_500Medium',
+  bodyFamilySemiBold: 'Manrope_600SemiBold',
+  bodyFamilyBold: 'Manrope_700Bold',
   // Font sizes
   xs: 11,
   sm: 13,
@@ -31,6 +52,7 @@ export const typography = {
   xl: 24,
   '2xl': 28,
   '3xl': 34,
+  '4xl': 40,
   // Line heights
   tight: 1.2,
   normal: 1.5,
@@ -40,6 +62,7 @@ export const typography = {
   medium: '500' as const,
   semibold: '600' as const,
   bold: '700' as const,
+  black: '800' as const,
 } as const;
 
 export const spacing = {
@@ -85,12 +108,26 @@ export const shadows = {
     shadowRadius: 12,
     elevation: 12,
   },
+  glow: {
+    shadowColor: '#f5a623',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 12,
+    elevation: 8,
+  },
+  purpleGlow: {
+    shadowColor: '#6001d1',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.3,
+    shadowRadius: 12,
+    elevation: 8,
+  },
 } as const;
 
 export const CHAIN_COLORS = {
   originGradientStart: 'rgba(245, 166, 35, 0.6)',   // amber
   originGradientEnd: 'rgba(245, 166, 35, 0.1)',
-  descendantGradientStart: 'rgba(16, 185, 129, 0.6)', // green
+  descendantGradientStart: 'rgba(16, 185, 129, 0.6)', // teal
   descendantGradientEnd: 'rgba(16, 185, 129, 0.1)',
   focusedBorder: '#8b5cf6',                           // purple
   focusedGlow: 'rgba(139, 92, 246, 0.3)',

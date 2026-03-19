@@ -41,11 +41,10 @@ export default function SongDetailScreen() {
     setSongError(null);
     let cancelled = false;
 
-    // Use resolved song from sample data if available, else fetch
-    if (sampleDetail?.song) {
-      setSong(sampleDetail.song);
-      navigation.setOptions({ title: sampleDetail.song.title });
-      return;
+    const localSong = sampleDetail?.song ?? null;
+    if (localSong) {
+      setSong(localSong);
+      navigation.setOptions({ title: localSong.title });
     }
 
     (async () => {
@@ -61,10 +60,15 @@ export default function SongDetailScreen() {
           track.energy = features.energy;
           track.danceability = features.danceability;
         }
-        setSong(track);
+        if (localSong) {
+          setSong({ ...localSong, ...track, genre: localSong.genre || track.genre });
+        } else {
+          setSong(track);
+        }
         navigation.setOptions({ title: track.title });
-      } catch {
-        if (!cancelled) setSongError('Could not load track. Check your connection.');
+      } catch (err) {
+        console.error('Track fetch error:', err);
+        if (!cancelled && !localSong) setSongError('Could not load track. Check your connection.');
       }
     })();
 
@@ -82,17 +86,17 @@ export default function SongDetailScreen() {
 
   if (songError) {
     return (
-      <View style={{ flex: 1, backgroundColor: colors.background, alignItems: 'center', justifyContent: 'center', gap: 16, paddingHorizontal: 40 }}>
+      <View style={{ flex: 1, backgroundColor: colors.backgroundDeep, alignItems: 'center', justifyContent: 'center', gap: 16, paddingHorizontal: 40 }}>
         <Ionicons name="alert-circle-outline" size={52} color={colors.error} />
-        <Text style={{ color: colors.textPrimary, fontSize: 18, fontWeight: '700', textAlign: 'center' }}>
+        <Text style={{ color: colors.textPrimary, fontSize: 18, fontFamily: 'PlusJakartaSans_700Bold', textAlign: 'center' }}>
           Something went wrong
         </Text>
-        <Text style={{ color: colors.textSecondary, textAlign: 'center' }}>{songError}</Text>
+        <Text style={{ color: colors.textSecondary, textAlign: 'center', fontFamily: 'Manrope_400Regular' }}>{songError}</Text>
         <Pressable
           onPress={() => { setSongError(null); }}
-          style={{ backgroundColor: colors.primary, borderRadius: 10, paddingHorizontal: 24, paddingVertical: 12 }}
+          style={{ backgroundColor: colors.primary, borderRadius: 12, paddingHorizontal: 24, paddingVertical: 12 }}
         >
-          <Text style={{ color: colors.background, fontWeight: '700' }}>Try Again</Text>
+          <Text style={{ color: colors.backgroundDeep, fontFamily: 'Manrope_700Bold' }}>Try Again</Text>
         </Pressable>
       </View>
     );
@@ -102,7 +106,7 @@ export default function SongDetailScreen() {
 
   return (
     <ScrollView
-      style={{ flex: 1, backgroundColor: colors.background }}
+      style={{ flex: 1, backgroundColor: colors.backgroundDeep }}
       contentContainerStyle={{ paddingBottom: 48 }}
     >
       {!displaySong ? (

@@ -10,24 +10,24 @@ interface Props {
 }
 
 export function PillBadge({ label, color, textColor, size = 'md' }: Props) {
-  const bg = color ?? colors.surfaceElevated;
+  const borderCol = color ?? colors.surfaceElevated;
   const fg = textColor ?? colors.textSecondary;
-  const paddingH = size === 'sm' ? 6 : 10;
-  const paddingV = size === 'sm' ? 2 : 4;
+  const paddingH = size === 'sm' ? 8 : 12;
+  const paddingV = size === 'sm' ? 3 : 5;
   const fontSize = size === 'sm' ? 11 : 12;
 
   return (
     <View
       style={{
-        backgroundColor: bg + '30',
+        backgroundColor: borderCol + '18',
         borderRadius: 100,
         paddingHorizontal: paddingH,
         paddingVertical: paddingV,
         borderWidth: 1,
-        borderColor: bg + '60',
+        borderColor: borderCol + '35',
       }}
     >
-      <Text style={{ color: fg, fontSize, fontWeight: '600', letterSpacing: 0.3 }}>
+      <Text style={{ color: fg, fontSize, fontFamily: 'Manrope_600SemiBold', letterSpacing: 0.3 }}>
         {label}
       </Text>
     </View>

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import {
   ActivityIndicator,
+  Dimensions,
   FlatList,
   Keyboard,
   Pressable,
@@ -10,6 +11,7 @@ import {
   TouchableWithoutFeedback,
   View,
 } from 'react-native';
+import { Image } from 'expo-image';
 import { useRouter } from 'expo-router';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
@@ -19,7 +21,7 @@ import { SongCardSkeleton } from '@/components/ui/LoadingSkeleton';
 import { useSearchStore } from '@/stores/searchStore';
 import { useDebounce } from '@/hooks/useDebounce';
 import { searchTracks } from '@/services/spotify';
-import { colors } from '@/constants/theme';
+import { colors, shadows } from '@/constants/theme';
 import { querySamplesByGenreAndEra } from '@/services/sampleCache';
 import type { NormalizedGenre, CachedSongData } from '@/types/cache';
 import type { Song } from '@/types';
@@ -80,10 +82,17 @@ export default function DiscoverScreen() {
     setIsLoading(true);
     searchTracks(debouncedQuery)
       .then((songs) => {
-        if (!cancelled) setResults(songs);
+        if (!cancelled) {
+          setResults(songs);
+          setIsLoading(false);
+        }
       })
-      .catch(() => {
-        if (!cancelled) setError('Search failed. Check your connection.');
+      .catch((err) => {
+        console.error('Search error:', err);
+        if (!cancelled) {
+          setError('Search failed. Check your connection.');
+          setIsLoading(false);
+        }
       });
     return () => { cancelled = true; };
   }, [debouncedQuery, setResults, setIsLoading, setError]);
@@ -104,17 +113,34 @@ export default function DiscoverScreen() {
 
   const showSearch = query.length > 0;
   const showHistory = !showSearch && history.length > 0;
-  const featuredSongs: Song[] = trendingData.sampleOfTheDay ? [trendingData.sampleOfTheDay] : [];
+  const tileWidth = (Dimensions.get('window').width - 60) / 2;
 
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: colors.background }} edges={['top']}>
+    <SafeAreaView style={{ flex: 1, backgroundColor: colors.backgroundDeep }} edges={['top']}>
       <TouchableWithoutFeedback onPress={Keyboard.dismiss}>
         <View style={{ flex: 1 }}>
           {/* Header */}
           <View style={{ paddingHorizontal: 20, paddingTop: 16, paddingBottom: 12 }}>
-            <Text style={{ color: colors.textPrimary, fontSize: 28, fontWeight: '800', marginBottom: 12 }}>
-              Discover
-            </Text>
+            <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 16 }}>
+              <Text style={{
+                color: colors.primary,
+                fontSize: 24,
+                fontFamily: 'PlusJakartaSans_800ExtraBold',
+                letterSpacing: -0.5,
+              }}>
+                Sample Detective
+              </Text>
+              <View style={{
+                width: 36,
+                height: 36,
+                borderRadius: 18,
+                backgroundColor: colors.surfaceHighest,
+                alignItems: 'center',
+                justifyContent: 'center',
+              }}>
+                <Ionicons name="person" size={18} color={colors.textSecondary} />
+              </View>
+            </View>
             <SearchBar
               value={query}
               onChangeText={setQuery}
@@ -137,14 +163,14 @@ export default function DiscoverScreen() {
                 ) : error ? (
                   <View style={{ alignItems: 'center', padding: 40, gap: 12 }}>
                     <Ionicons name="alert-circle-outline" size={40} color={colors.error} />
-                    <Text style={{ color: colors.textSecondary, textAlign: 'center' }}>{error}</Text>
-                    <Pressable onPress={() => setQuery(query)} style={{ backgroundColor: colors.primary, borderRadius: 8, paddingHorizontal: 16, paddingVertical: 8 }}>
-                      <Text style={{ color: colors.background, fontWeight: '700' }}>Retry</Text>
+                    <Text style={{ color: colors.textSecondary, textAlign: 'center', fontFamily: 'Manrope_400Regular' }}>{error}</Text>
+                    <Pressable onPress={() => setQuery(query)} style={{ backgroundColor: colors.primary, borderRadius: 12, paddingHorizontal: 16, paddingVertical: 8 }}>
+                      <Text style={{ color: colors.backgroundDeep, fontFamily: 'Manrope_700Bold' }}>Retry</Text>
                     </Pressable>
                   </View>
                 ) : results.length === 0 && debouncedQuery ? (
                   <View style={{ alignItems: 'center', padding: 40 }}>
-                    <Text style={{ color: colors.textMuted }}>No songs found for "{debouncedQuery}"</Text>
+                    <Text style={{ color: colors.textMuted, fontFamily: 'Manrope_400Regular' }}>No songs found for "{debouncedQuery}"</Text>
                   </View>
                 ) : null
               }
@@ -157,81 +183,80 @@ export default function DiscoverScreen() {
               refreshControl={<RefreshControl refreshing={refreshing} onRefresh={handleRefresh} tintColor={colors.primary} />}
               contentContainerStyle={{ paddingBottom: 20 }}
             >
-              {/* Genre Cards */}
-              <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ paddingHorizontal: 16, marginTop: 16 }}>
-                {GENRES.map((genre) => (
-                  <Pressable
-                    key={genre.id}
-                    onPress={() => setSelectedGenre(selectedGenre === genre.id ? null : genre.id)}
-                    style={{
-                      marginRight: 12,
-                      paddingHorizontal: 16,
-                      paddingVertical: 12,
-                      borderRadius: 12,
-                      flexDirection: 'row',
-                      alignItems: 'center',
-                      backgroundColor: selectedGenre === genre.id
-                        ? 'rgba(124, 58, 237, 0.2)'
-                        : 'rgba(255, 255, 255, 0.06)',
-                      borderWidth: 1,
-                      borderColor: selectedGenre === genre.id
-                        ? 'rgba(124, 58, 237, 0.4)'
-                        : 'rgba(255, 255, 255, 0.08)',
-                    }}
-                  >
-                    <Ionicons
-                      name={genre.icon as any}
-                      size={16}
-                      color={selectedGenre === genre.id ? '#7c3aed' : '#a0a0a0'}
-                    />
-                    <Text
-                      style={{
-                        marginLeft: 8,
-                        fontSize: 14,
-                        fontWeight: '500',
-                        color: selectedGenre === genre.id ? '#c084fc' : '#a0a0a0',
-                      }}
+              {/* Genre Filter Pills */}
+              <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ paddingHorizontal: 16, marginTop: 8 }}>
+                {GENRES.map((genre) => {
+                  const isSelected = selectedGenre === genre.id;
+                  return (
+                    <Pressable
+                      key={genre.id}
+                      onPress={() => setSelectedGenre(isSelected ? null : genre.id)}
+                      style={[
+                        {
+                          marginRight: 10,
+                          paddingHorizontal: 16,
+                          paddingVertical: 10,
+                          borderRadius: 16,
+                          flexDirection: 'row',
+                          alignItems: 'center',
+                          backgroundColor: isSelected
+                            ? 'rgba(96, 1, 209, 0.25)'
+                            : 'rgba(255, 255, 255, 0.06)',
+                        },
+                        isSelected ? shadows.purpleGlow : {},
+                      ]}
                     >
-                      {genre.label}
-                    </Text>
-                  </Pressable>
-                ))}
+                      <Ionicons
+                        name={genre.icon as any}
+                        size={15}
+                        color={isSelected ? '#d2bbff' : '#9ca3af'}
+                      />
+                      <Text
+                        style={{
+                          marginLeft: 8,
+                          fontSize: 13,
+                          fontFamily: isSelected ? 'Manrope_600SemiBold' : 'Manrope_500Medium',
+                          color: isSelected ? '#d2bbff' : '#9ca3af',
+                        }}
+                      >
+                        {genre.label}
+                      </Text>
+                    </Pressable>
+                  );
+                })}
               </ScrollView>
 
               {/* Decade Filter Pills */}
               {selectedGenre && (
-                <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ paddingHorizontal: 16, marginTop: 8 }}>
-                  {DECADES.map((decade) => (
-                    <Pressable
-                      key={decade.label}
-                      onPress={() => setSelectedDecade(
-                        selectedDecade?.start === decade.start ? null : decade
-                      )}
-                      style={{
-                        marginRight: 8,
-                        paddingHorizontal: 12,
-                        paddingVertical: 6,
-                        borderRadius: 999,
-                        backgroundColor: selectedDecade?.start === decade.start
-                          ? 'rgba(245, 166, 35, 0.2)'
-                          : 'rgba(255, 255, 255, 0.04)',
-                        borderWidth: 1,
-                        borderColor: selectedDecade?.start === decade.start
-                          ? 'rgba(245, 166, 35, 0.4)'
-                          : 'rgba(255, 255, 255, 0.06)',
-                      }}
-                    >
-                      <Text
+                <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ paddingHorizontal: 16, marginTop: 10 }}>
+                  {DECADES.map((decade) => {
+                    const isSelected = selectedDecade?.start === decade.start;
+                    return (
+                      <Pressable
+                        key={decade.label}
+                        onPress={() => setSelectedDecade(isSelected ? null : decade)}
                         style={{
-                          fontSize: 12,
-                          fontWeight: '500',
-                          color: selectedDecade?.start === decade.start ? '#f5a623' : '#606060',
+                          marginRight: 8,
+                          paddingHorizontal: 14,
+                          paddingVertical: 6,
+                          borderRadius: 999,
+                          backgroundColor: isSelected
+                            ? 'rgba(245, 166, 35, 0.2)'
+                            : 'rgba(255, 255, 255, 0.04)',
                         }}
                       >
-                        {decade.label}
-                      </Text>
-                    </Pressable>
-                  ))}
+                        <Text
+                          style={{
+                            fontSize: 12,
+                            fontFamily: isSelected ? 'Manrope_600SemiBold' : 'Manrope_500Medium',
+                            color: isSelected ? '#ffc880' : '#606060',
+                          }}
+                        >
+                          {decade.label}
+                        </Text>
+                      </Pressable>
+                    );
+                  })}
                 </ScrollView>
               )}
 
@@ -239,9 +264,9 @@ export default function DiscoverScreen() {
               {selectedGenre && (
                 <View style={{ marginTop: 16 }}>
                   {isBrowsing ? (
-                    <ActivityIndicator size="small" color="#7c3aed" style={{ paddingVertical: 32 }} />
+                    <ActivityIndicator size="small" color="#d2bbff" style={{ paddingVertical: 32 }} />
                   ) : browseResults.length === 0 ? (
-                    <Text style={{ color: colors.textMuted, textAlign: 'center', paddingVertical: 32 }}>
+                    <Text style={{ color: colors.textMuted, textAlign: 'center', paddingVertical: 32, fontFamily: 'Manrope_400Regular' }}>
                       No songs found for this filter yet. Explore more songs to grow the database!
                     </Text>
                   ) : (
@@ -249,13 +274,21 @@ export default function DiscoverScreen() {
                       <Pressable
                         key={result.spotifyId}
                         onPress={() => router.push(`/song/${result.spotifyId}`)}
-                        style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, paddingVertical: 12 }}
+                        style={({ pressed }) => ({
+                          flexDirection: 'row',
+                          alignItems: 'center',
+                          paddingHorizontal: 16,
+                          paddingVertical: 12,
+                          backgroundColor: pressed ? colors.surface : 'transparent',
+                          borderRadius: 12,
+                          marginHorizontal: 8,
+                        })}
                       >
                         <View style={{ flex: 1 }}>
-                          <Text style={{ color: colors.textPrimary, fontWeight: '500' }} numberOfLines={1}>
+                          <Text style={{ color: colors.textPrimary, fontFamily: 'Manrope_600SemiBold' }} numberOfLines={1}>
                             {result.data.title}
                           </Text>
-                          <Text style={{ color: colors.textSecondary, fontSize: 12, marginTop: 2 }} numberOfLines={1}>
+                          <Text style={{ color: colors.textSecondary, fontSize: 12, marginTop: 2, fontFamily: 'Manrope_400Regular' }} numberOfLines={1}>
                             {result.data.artist} · {result.data.year}
                           </Text>
                         </View>
@@ -270,9 +303,9 @@ export default function DiscoverScreen() {
               {showHistory && (
                 <View style={{ paddingHorizontal: 20, marginBottom: 24 }}>
                   <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12 }}>
-                    <Text style={{ color: colors.textPrimary, fontSize: 17, fontWeight: '700' }}>Recent</Text>
+                    <Text style={{ color: colors.textPrimary, fontSize: 17, fontFamily: 'PlusJakartaSans_700Bold' }}>Recent</Text>
                     <Pressable onPress={clearHistory}>
-                      <Text style={{ color: colors.textMuted, fontSize: 13 }}>Clear</Text>
+                      <Text style={{ color: colors.textMuted, fontSize: 13, fontFamily: 'Manrope_400Regular' }}>Clear</Text>
                     </Pressable>
                   </View>
                   {history.map((term) => (
@@ -282,28 +315,84 @@ export default function DiscoverScreen() {
                       style={{ flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 10 }}
                     >
                       <Ionicons name="time-outline" size={18} color={colors.textMuted} />
-                      <Text style={{ color: colors.textSecondary, fontSize: 15, flex: 1 }}>{term}</Text>
+                      <Text style={{ color: colors.textSecondary, fontSize: 15, flex: 1, fontFamily: 'Manrope_400Regular' }}>{term}</Text>
                     </Pressable>
                   ))}
                 </View>
               )}
 
-              {/* Trending picks preview */}
-              <View style={{ paddingHorizontal: 20 }}>
-                <Text style={{ color: colors.textPrimary, fontSize: 17, fontWeight: '700', marginBottom: 4 }}>
+              {/* Where to Start Grid */}
+              <View style={{ paddingHorizontal: 20, marginTop: 8 }}>
+                <Text style={{ color: colors.textPrimary, fontSize: 17, fontFamily: 'PlusJakartaSans_700Bold', marginBottom: 4 }}>
                   Where to start
                 </Text>
-                <Text style={{ color: colors.textMuted, fontSize: 13, marginBottom: 16 }}>
+                <Text style={{ color: colors.textMuted, fontSize: 13, marginBottom: 16, fontFamily: 'Manrope_400Regular' }}>
                   Search any song or tap a classic below
                 </Text>
-                {(trendingData.quickStarters as Song[] ?? []).map((song: Song, i: number) => (
-                  <SongCard
-                    key={song.id}
-                    song={song}
-                    onPress={() => handleSongPress(song)}
-                    index={i}
-                  />
-                ))}
+                <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent: 'space-between' }}>
+                  {(trendingData.quickStarters as Song[] ?? []).map((song: Song) => (
+                    <Pressable
+                      key={song.id}
+                      onPress={() => handleSongPress(song)}
+                      style={({ pressed }) => ({
+                        width: tileWidth,
+                        marginBottom: 20,
+                        opacity: pressed ? 0.8 : 1,
+                      })}
+                    >
+                      <View style={{ borderRadius: 16, overflow: 'hidden', position: 'relative' }}>
+                        <Image
+                          source={{ uri: song.albumArtUrl }}
+                          style={{ width: tileWidth, height: tileWidth, borderRadius: 16 }}
+                          contentFit="cover"
+                          transition={200}
+                        />
+                        {/* Gradient overlay */}
+                        <View style={{
+                          position: 'absolute',
+                          bottom: 0,
+                          left: 0,
+                          right: 0,
+                          height: tileWidth * 0.5,
+                          backgroundColor: 'transparent',
+                        }}>
+                          <View style={{
+                            flex: 1,
+                            backgroundColor: 'rgba(0,0,0,0.6)',
+                            borderBottomLeftRadius: 16,
+                            borderBottomRightRadius: 16,
+                          }} />
+                        </View>
+                        {/* Play icon */}
+                        <View style={{
+                          position: 'absolute',
+                          bottom: 10,
+                          right: 10,
+                          width: 28,
+                          height: 28,
+                          borderRadius: 14,
+                          backgroundColor: 'rgba(245,166,35,0.9)',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                        }}>
+                          <Ionicons name="play" size={14} color="#0a0a0a" style={{ marginLeft: 2 }} />
+                        </View>
+                      </View>
+                      <Text
+                        style={{ color: colors.textPrimary, fontSize: 13, fontFamily: 'PlusJakartaSans_600SemiBold', marginTop: 10 }}
+                        numberOfLines={1}
+                      >
+                        {song.title}
+                      </Text>
+                      <Text
+                        style={{ color: colors.textSecondary, fontSize: 12, marginTop: 2, fontFamily: 'Manrope_400Regular' }}
+                        numberOfLines={1}
+                      >
+                        {song.artist}
+                      </Text>
+                    </Pressable>
+                  ))}
+                </View>
               </View>
             </ScrollView>
           )}

@@ -25,30 +25,32 @@ export const SongCard = memo(function SongCard({ song, onPress, index = 0, showY
         alignItems: 'center',
         padding: 12,
         gap: 12,
-        backgroundColor: pressed ? colors.surfaceElevated : 'transparent',
-        borderRadius: 12,
+        backgroundColor: pressed ? colors.surfaceHigh : colors.surface,
+        borderRadius: 16,
+        marginHorizontal: 4,
+        marginBottom: 4,
       })}
     >
       <Image
         source={{ uri: song.albumArtUrl }}
-        style={{ width: 56, height: 56, borderRadius: 8 }}
+        style={{ width: 56, height: 56, borderRadius: 10 }}
         contentFit="cover"
         transition={200}
         placeholder={require('@/assets/images/album-placeholder.png')}
       />
       <View style={{ flex: 1 }}>
         <Text
-          style={{ color: colors.textPrimary, fontSize: 15, fontWeight: '600' }}
+          style={{ color: colors.textPrimary, fontSize: 15, fontFamily: 'PlusJakartaSans_600SemiBold' }}
           numberOfLines={1}
         >
           {truncate(song.title, 40)}
         </Text>
-        <Text style={{ color: colors.textSecondary, fontSize: 13, marginTop: 2 }} numberOfLines={1}>
+        <Text style={{ color: colors.textSecondary, fontSize: 13, marginTop: 2, fontFamily: 'Manrope_400Regular' }} numberOfLines={1}>
           {truncate(song.artist, 35)}
           {showYear && song.year ? ` · ${song.year}` : ''}
         </Text>
         {song.genre ? (
-          <Text style={{ color: colors.textMuted, fontSize: 11, marginTop: 2 }} numberOfLines={1}>
+          <Text style={{ color: colors.textMuted, fontSize: 11, marginTop: 2, fontFamily: 'Manrope_400Regular' }} numberOfLines={1}>
             {song.genre}
           </Text>
         ) : null}
@@ -56,13 +58,13 @@ export const SongCard = memo(function SongCard({ song, onPress, index = 0, showY
       {song.previewUrl === null && (
         <View
           style={{
-            backgroundColor: colors.surfaceElevated,
-            borderRadius: 4,
+            backgroundColor: colors.surfaceHighest,
+            borderRadius: 6,
             paddingHorizontal: 6,
             paddingVertical: 2,
           }}
         >
-          <Text style={{ color: colors.textMuted, fontSize: 10 }}>No preview</Text>
+          <Text style={{ color: colors.textMuted, fontSize: 10, fontFamily: 'Manrope_500Medium' }}>No preview</Text>
         </View>
       )}
     </AnimatedPressable>

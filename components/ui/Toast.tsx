@@ -6,9 +6,9 @@ import { useToastStore } from '@/stores/toastStore';
 import { colors } from '@/constants/theme';
 
 const iconMap = {
-  info: 'information-circle',
-  error: 'alert-circle',
-  success: 'checkmark-circle',
+  info: 'information-circle' as const,
+  error: 'alert-circle' as const,
+  success: 'checkmark-circle' as const,
 };
 
 const colorMap = {

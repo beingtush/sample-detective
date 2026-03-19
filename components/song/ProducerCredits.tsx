@@ -20,17 +20,15 @@ export function ProducerCredits({ producers }: Props) {
         flexDirection: 'row',
         alignItems: 'center',
         gap: 8,
-        paddingHorizontal: 20,
-        paddingVertical: 10,
+        paddingHorizontal: 16,
+        paddingVertical: 12,
         backgroundColor: colors.surface,
-        borderRadius: 10,
-        borderWidth: 1,
-        borderColor: colors.border,
-        marginHorizontal: 20,
+        borderRadius: 16,
+        marginHorizontal: 16,
       }}
     >
       <Ionicons name="headset-outline" size={16} color={colors.textMuted} />
-      <Text style={{ color: colors.textSecondary, fontSize: 13 }}>
+      <Text style={{ color: colors.textSecondary, fontSize: 13, fontFamily: 'Manrope_400Regular' }}>
         <Text style={{ color: colors.textMuted }}>Produced by </Text>
         {label}
       </Text>

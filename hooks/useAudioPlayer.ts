@@ -26,12 +26,18 @@ export function useAudioPlayer() {
         return;
       }
       setCurrentTrack(song);
-      setIsPlaying(true);
       setProgress(0);
-      await audioManager.play(song.previewUrl, (pos, dur) => {
-        setProgress(dur > 0 ? pos / dur : 0);
-        setDuration(dur);
-      });
+      try {
+        await audioManager.play(song.previewUrl, (pos, dur) => {
+          setProgress(dur > 0 ? pos / dur : 0);
+          setDuration(dur);
+        });
+        setIsPlaying(true);
+      } catch (err) {
+        console.error('Audio playback error:', err);
+        setIsPlaying(false);
+        showToast('Could not play preview', 'error');
+      }
     },
     [currentTrack, isPlaying, setCurrentTrack, setIsPlaying, setProgress, setDuration, showToast],
   );

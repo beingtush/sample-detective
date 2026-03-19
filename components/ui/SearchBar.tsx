@@ -17,7 +17,7 @@ export function SearchBar({
   onChangeText,
   onClear,
   onSubmit,
-  placeholder = 'Search songs, artists…',
+  placeholder = 'Search songs, artists...',
   autoFocus = false,
 }: Props) {
   const inputRef = useRef<TextInput>(null);
@@ -27,13 +27,11 @@ export function SearchBar({
       style={{
         flexDirection: 'row',
         alignItems: 'center',
-        backgroundColor: colors.surfaceElevated,
-        borderRadius: 12,
-        borderWidth: 1,
-        borderColor: colors.border,
-        paddingHorizontal: 12,
-        height: 48,
-        gap: 8,
+        backgroundColor: colors.surfaceDim,
+        borderRadius: 16,
+        paddingHorizontal: 16,
+        height: 50,
+        gap: 10,
       }}
     >
       <Ionicons name="search" size={18} color={colors.textMuted} />
@@ -52,6 +50,7 @@ export function SearchBar({
           flex: 1,
           color: colors.textPrimary,
           fontSize: 15,
+          fontFamily: 'Manrope_400Regular',
           paddingVertical: 0,
         }}
       />

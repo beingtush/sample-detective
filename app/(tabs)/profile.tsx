@@ -6,7 +6,7 @@ import { Ionicons } from '@expo/vector-icons';
 import { useAuthStore } from '@/stores/authStore';
 import { useCrateStore } from '@/stores/crateStore';
 import { signOut, signInWithGoogle } from '@/services/firebase';
-import { colors } from '@/constants/theme';
+import { colors, shadows } from '@/constants/theme';
 
 // eslint-disable-next-line @typescript-eslint/no-require-imports
 const { version } = require('../../package.json');
@@ -29,13 +29,13 @@ function SettingRow({ icon, label, value, onPress, danger = false }: SettingRowP
         alignItems: 'center',
         paddingHorizontal: 20,
         paddingVertical: 14,
-        backgroundColor: pressed ? colors.surfaceElevated : 'transparent',
+        backgroundColor: pressed ? colors.surfaceHigh : 'transparent',
         gap: 14,
       })}
     >
       <Ionicons name={icon} size={20} color={danger ? colors.error : colors.textSecondary} />
-      <Text style={{ flex: 1, color: danger ? colors.error : colors.textPrimary, fontSize: 15 }}>{label}</Text>
-      {value ? <Text style={{ color: colors.textMuted, fontSize: 13 }}>{value}</Text> : null}
+      <Text style={{ flex: 1, color: danger ? colors.error : colors.textPrimary, fontSize: 15, fontFamily: 'Manrope_500Medium' }}>{label}</Text>
+      {value ? <Text style={{ color: colors.textMuted, fontSize: 13, fontFamily: 'Manrope_400Regular' }}>{value}</Text> : null}
       {onPress && !danger ? <Ionicons name="chevron-forward" size={16} color={colors.textMuted} /> : null}
     </Pressable>
   );
@@ -69,10 +69,10 @@ export default function ProfileScreen() {
   }
 
   return (
-    <SafeAreaView style={{ flex: 1, backgroundColor: colors.background }} edges={['top']}>
+    <SafeAreaView style={{ flex: 1, backgroundColor: colors.backgroundDeep }} edges={['top']}>
       <ScrollView contentContainerStyle={{ paddingBottom: 40 }}>
         <View style={{ paddingHorizontal: 20, paddingTop: 16, paddingBottom: 20 }}>
-          <Text style={{ color: colors.textPrimary, fontSize: 28, fontWeight: '800' }}>Profile</Text>
+          <Text style={{ color: colors.textPrimary, fontSize: 34, fontFamily: 'PlusJakartaSans_800ExtraBold' }}>Profile</Text>
         </View>
 
         {user ? (
@@ -85,9 +85,7 @@ export default function ProfileScreen() {
                 marginHorizontal: 20,
                 padding: 16,
                 backgroundColor: colors.surface,
-                borderRadius: 16,
-                borderWidth: 1,
-                borderColor: colors.border,
+                borderRadius: 20,
                 gap: 16,
                 marginBottom: 24,
               }}
@@ -99,13 +97,13 @@ export default function ProfileScreen() {
                   contentFit="cover"
                 />
               ) : (
-                <View style={{ width: 60, height: 60, borderRadius: 30, backgroundColor: colors.surfaceElevated, alignItems: 'center', justifyContent: 'center' }}>
+                <View style={{ width: 60, height: 60, borderRadius: 30, backgroundColor: colors.surfaceHighest, alignItems: 'center', justifyContent: 'center' }}>
                   <Ionicons name="person" size={28} color={colors.textMuted} />
                 </View>
               )}
               <View style={{ flex: 1 }}>
-                <Text style={{ color: colors.textPrimary, fontSize: 18, fontWeight: '700' }}>{user.displayName}</Text>
-                <Text style={{ color: colors.textMuted, fontSize: 13, marginTop: 2 }}>{user.email}</Text>
+                <Text style={{ color: colors.textPrimary, fontSize: 18, fontFamily: 'PlusJakartaSans_700Bold' }}>{user.displayName}</Text>
+                <Text style={{ color: colors.textMuted, fontSize: 13, marginTop: 2, fontFamily: 'Manrope_400Regular' }}>{user.email}</Text>
               </View>
             </View>
 
@@ -127,35 +125,33 @@ export default function ProfileScreen() {
                   style={{
                     flex: 1,
                     backgroundColor: colors.surface,
-                    borderRadius: 12,
-                    borderWidth: 1,
-                    borderColor: colors.border,
+                    borderRadius: 16,
                     padding: 16,
                     alignItems: 'center',
                   }}
                 >
-                  <Text style={{ color: colors.primary, fontSize: 26, fontWeight: '800' }}>{value}</Text>
-                  <Text style={{ color: colors.textMuted, fontSize: 12, marginTop: 4 }}>{label}</Text>
+                  <Text style={{ color: colors.primary, fontSize: 26, fontFamily: 'PlusJakartaSans_800ExtraBold' }}>{value}</Text>
+                  <Text style={{ color: colors.textMuted, fontSize: 12, marginTop: 4, fontFamily: 'Manrope_400Regular' }}>{label}</Text>
                 </View>
               ))}
             </View>
 
             {/* Settings */}
-            <View style={{ marginHorizontal: 20, backgroundColor: colors.surface, borderRadius: 16, borderWidth: 1, borderColor: colors.border, overflow: 'hidden' }}>
+            <View style={{ marginHorizontal: 20, backgroundColor: colors.surface, borderRadius: 20, overflow: 'hidden' }}>
               <SettingRow icon="notifications-outline" label="Notifications" value="Off" />
-              <View style={{ height: 1, backgroundColor: colors.border }} />
+              <View style={{ height: 1, backgroundColor: colors.border, marginHorizontal: 20 }} />
               <SettingRow icon="information-circle-outline" label="App Version" value={`v${version}`} />
-              <View style={{ height: 1, backgroundColor: colors.border }} />
+              <View style={{ height: 1, backgroundColor: colors.border, marginHorizontal: 20 }} />
               <SettingRow icon="log-out-outline" label="Sign Out" onPress={handleSignOut} danger />
             </View>
           </>
         ) : (
           <View style={{ alignItems: 'center', paddingTop: 60, paddingHorizontal: 40, gap: 16 }}>
             <Ionicons name="person-circle-outline" size={80} color={colors.textMuted} />
-            <Text style={{ color: colors.textPrimary, fontSize: 20, fontWeight: '700', textAlign: 'center' }}>
+            <Text style={{ color: colors.textPrimary, fontSize: 20, fontFamily: 'PlusJakartaSans_700Bold', textAlign: 'center' }}>
               Sign in to sync your crate
             </Text>
-            <Text style={{ color: colors.textSecondary, fontSize: 14, textAlign: 'center', lineHeight: 20 }}>
+            <Text style={{ color: colors.textSecondary, fontSize: 14, textAlign: 'center', lineHeight: 20, fontFamily: 'Manrope_400Regular' }}>
               Your saved songs will sync across devices with Google.
             </Text>
             <Pressable
@@ -165,20 +161,20 @@ export default function ProfileScreen() {
                 alignItems: 'center',
                 gap: 10,
                 backgroundColor: colors.primary,
-                borderRadius: 12,
-                paddingHorizontal: 24,
+                borderRadius: 100,
+                paddingHorizontal: 28,
                 paddingVertical: 14,
                 marginTop: 8,
                 opacity: pressed ? 0.85 : 1,
+                ...shadows.glow,
               })}
             >
-              <Ionicons name="logo-google" size={20} color={colors.background} />
-              <Text style={{ color: colors.background, fontSize: 16, fontWeight: '700' }}>
+              <Ionicons name="logo-google" size={20} color={colors.backgroundDeep} />
+              <Text style={{ color: colors.backgroundDeep, fontSize: 16, fontFamily: 'Manrope_700Bold' }}>
                 Continue with Google
               </Text>
             </Pressable>
-            {/* App version for non-signed-in users */}
-            <Text style={{ color: colors.textMuted, fontSize: 12, marginTop: 20 }}>v{version}</Text>
+            <Text style={{ color: colors.textMuted, fontSize: 12, marginTop: 20, fontFamily: 'Manrope_400Regular' }}>v{version}</Text>
           </View>
         )}
       </ScrollView>

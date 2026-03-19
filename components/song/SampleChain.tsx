@@ -7,6 +7,7 @@ import { SampleChainNode } from './SampleChainNode';
 import { SampleChainRibbon } from './SampleChainRibbon';
 import { FullChainButton } from './FullChainButton';
 import { SampleListSkeleton } from '@/components/ui/LoadingSkeleton';
+import { colors } from '@/constants/theme';
 
 interface SampleChainProps {
   nodes: ChainNode[];
@@ -33,7 +34,7 @@ export function SampleChain({
 }: SampleChainProps) {
   if (isLoadingL1) {
     return (
-      <View className="px-4 py-6">
+      <View style={{ paddingHorizontal: 16, paddingVertical: 24 }}>
         <SampleListSkeleton />
       </View>
     );
@@ -41,11 +42,11 @@ export function SampleChain({
 
   if (error) {
     return (
-      <View className="items-center py-8 px-4">
-        <Ionicons name="alert-circle-outline" size={40} color="#ef4444" />
-        <Text className="text-textSecondary text-center mt-3 mb-4">{error}</Text>
-        <Pressable onPress={onRetry} className="px-6 py-2 rounded-full bg-accent">
-          <Text className="text-white font-semibold">Retry</Text>
+      <View style={{ alignItems: 'center', paddingVertical: 32, paddingHorizontal: 16 }}>
+        <Ionicons name="alert-circle-outline" size={40} color={colors.error} />
+        <Text style={{ color: colors.textSecondary, textAlign: 'center', marginTop: 12, marginBottom: 16, fontFamily: 'Manrope_400Regular' }}>{error}</Text>
+        <Pressable onPress={onRetry} style={{ paddingHorizontal: 24, paddingVertical: 8, borderRadius: 100, backgroundColor: colors.accentLight }}>
+          <Text style={{ color: '#fff', fontFamily: 'Manrope_600SemiBold' }}>Retry</Text>
         </Pressable>
       </View>
     );
@@ -53,33 +54,43 @@ export function SampleChain({
 
   if (nodes.length <= 1) {
     return (
-      <Animated.View entering={FadeIn} className="items-center py-8 px-4">
-        <Ionicons name="musical-notes-outline" size={40} color="#606060" />
-        <Text className="text-textSecondary text-center mt-3">
+      <Animated.View entering={FadeIn} style={{ alignItems: 'center', paddingVertical: 32, paddingHorizontal: 16 }}>
+        <Ionicons name="musical-notes-outline" size={40} color={colors.textMuted} />
+        <Text style={{ color: colors.textSecondary, textAlign: 'center', marginTop: 12, fontFamily: 'Manrope_400Regular' }}>
           No sample connections found for this track.
         </Text>
       </Animated.View>
     );
   }
 
-  // Build ribbon lookup: key = `${fromId}-${toId}`
-  const ribbonMap = new Map<string, ChainRibbon>();
-  for (const r of ribbons) {
-    ribbonMap.set(`${r.fromId}-${r.toId}`, r);
-  }
-
-  // Section labels
   const hasOrigins = nodes.some((n) => n.type === 'origin');
-  const hasDescendants = nodes.some((n) => n.type === 'descendant');
 
   return (
-    <View className="py-4">
+    <View style={{ paddingVertical: 16 }}>
       {/* Section: Origins */}
       {hasOrigins && (
         <Animated.View entering={FadeIn}>
-          <View className="flex-row items-center px-4 mb-3">
-            <View className="w-2 h-2 rounded-full bg-[#f5a623] mr-2" />
-            <Text className="text-[#f5a623] text-xs font-semibold uppercase tracking-wider">
+          <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, marginBottom: 12 }}>
+            {/* Glowing dot */}
+            <View style={{
+              width: 10,
+              height: 10,
+              borderRadius: 5,
+              backgroundColor: colors.primary,
+              marginRight: 10,
+              shadowColor: colors.primary,
+              shadowOffset: { width: 0, height: 0 },
+              shadowOpacity: 0.8,
+              shadowRadius: 6,
+              elevation: 4,
+            }} />
+            <Text style={{
+              color: colors.primary,
+              fontSize: 12,
+              fontFamily: 'Manrope_700Bold',
+              textTransform: 'uppercase',
+              letterSpacing: 2,
+            }}>
               Sampled From
             </Text>
           </View>
@@ -94,10 +105,6 @@ export function SampleChain({
           node.parentId &&
           (prevNode.id === node.parentId || prevNode.parentId === node.parentId);
 
-        // Section divider before focused song
-        const showFocusedLabel = node.type === 'focused';
-
-        // Section divider before descendants
         const showDescendantLabel =
           node.type === 'descendant' && prevNode?.type !== 'descendant';
 
@@ -112,9 +119,27 @@ export function SampleChain({
             )}
 
             {showDescendantLabel && (
-              <View className="flex-row items-center px-4 mt-6 mb-3">
-                <View className="w-2 h-2 rounded-full bg-[#10b981] mr-2" />
-                <Text className="text-[#10b981] text-xs font-semibold uppercase tracking-wider">
+              <View style={{ flexDirection: 'row', alignItems: 'center', paddingHorizontal: 16, marginTop: 24, marginBottom: 12 }}>
+                {/* Glowing dot */}
+                <View style={{
+                  width: 10,
+                  height: 10,
+                  borderRadius: 5,
+                  backgroundColor: '#10b981',
+                  marginRight: 10,
+                  shadowColor: '#10b981',
+                  shadowOffset: { width: 0, height: 0 },
+                  shadowOpacity: 0.8,
+                  shadowRadius: 6,
+                  elevation: 4,
+                }} />
+                <Text style={{
+                  color: '#10b981',
+                  fontSize: 12,
+                  fontFamily: 'Manrope_700Bold',
+                  textTransform: 'uppercase',
+                  letterSpacing: 2,
+                }}>
                   Sampled By
                 </Text>
               </View>
@@ -127,9 +152,9 @@ export function SampleChain({
 
       {/* Level 2 loading indicator */}
       {isLoadingL2 && (
-        <View className="flex-row items-center justify-center py-4">
-          <ActivityIndicator size="small" color="#8b5cf6" />
-          <Text className="text-textMuted text-xs ml-2">Loading deeper connections...</Text>
+        <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'center', paddingVertical: 16 }}>
+          <ActivityIndicator size="small" color={colors.accentLight} />
+          <Text style={{ color: colors.textMuted, fontSize: 12, marginLeft: 8, fontFamily: 'Manrope_400Regular' }}>Loading deeper connections...</Text>
         </View>
       )}
 

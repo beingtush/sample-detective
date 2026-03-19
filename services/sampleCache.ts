@@ -14,10 +14,12 @@ import { SAMPLES_COLLECTION, CACHE_MAX_AGE_DAYS } from '@/constants/api';
 import { CachedSongData, CachedSampleRef, NormalizedGenre } from '@/types/cache';
 import { normalizeGenre } from '@/utils/normalizeGenre';
 
-// Lazy Firestore instance — avoids module-scope initialization failures in tests
-// where firebase/firestore is mocked and getFirestore() returns undefined.
+// Lazy Firestore instance — imports the already-initialized instance from firebase.ts
+// to avoid calling getFirestore() without an app reference.
 function getDb() {
-  return getFirestore();
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const { firestore } = require('@/services/firebase');
+  return firestore;
 }
 
 export function isCacheExpired(scrapedAt: number): boolean {

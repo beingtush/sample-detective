@@ -1,7 +1,7 @@
 import React, { memo } from 'react';
 import { View, Text } from 'react-native';
 import Animated, { FadeIn } from 'react-native-reanimated';
-import { CHAIN_COLORS } from '@/constants/theme';
+import { CHAIN_COLORS, colors } from '@/constants/theme';
 
 interface SampleChainRibbonProps {
   element: string;
@@ -15,38 +15,57 @@ export const SampleChainRibbon = memo(function SampleChainRibbon({
   index,
 }: SampleChainRibbonProps) {
   const isOrigin = direction === 'origin';
-  const gradientStart = isOrigin
+  const gradientColor = isOrigin
     ? CHAIN_COLORS.originGradientStart
     : CHAIN_COLORS.descendantGradientStart;
+  const textColor = isOrigin ? colors.primary : '#10b981';
 
   return (
     <Animated.View
       entering={FadeIn.delay(index * 60).duration(400)}
-      className="items-center py-1"
+      style={{ alignItems: 'center', paddingVertical: 2 }}
     >
-      {/* Ribbon line */}
+      {/* Gradient connector line */}
       <View
-        className="w-[3px] h-8 rounded-full"
-        style={{ backgroundColor: gradientStart }}
+        style={{
+          width: 2,
+          height: 28,
+          borderRadius: 1,
+          backgroundColor: gradientColor,
+        }}
       />
 
       {/* Element label */}
       <View
-        className="px-3 py-1 rounded-full mt-1 mb-1"
-        style={{ backgroundColor: CHAIN_COLORS.ribbonLabelBg }}
+        style={{
+          paddingHorizontal: 12,
+          paddingVertical: 4,
+          borderRadius: 100,
+          marginVertical: 2,
+          backgroundColor: CHAIN_COLORS.ribbonLabelBg,
+        }}
       >
         <Text
-          className="text-[10px] font-semibold uppercase tracking-wider"
-          style={{ color: isOrigin ? '#f5a623' : '#10b981' }}
+          style={{
+            fontSize: 10,
+            fontFamily: 'Manrope_700Bold',
+            textTransform: 'uppercase',
+            letterSpacing: 1.5,
+            color: textColor,
+          }}
         >
           {element}
         </Text>
       </View>
 
-      {/* Ribbon line */}
+      {/* Gradient connector line */}
       <View
-        className="w-[3px] h-8 rounded-full"
-        style={{ backgroundColor: gradientStart }}
+        style={{
+          width: 2,
+          height: 28,
+          borderRadius: 1,
+          backgroundColor: gradientColor,
+        }}
       />
     </Animated.View>
   );
